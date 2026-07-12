@@ -274,10 +274,4 @@ bi/
 │       └── App.js
 ├── conftest.py
 └── db.sqlite3
-```
 
----
-
-## 📄 License
-
-No license currently specified — treat as private/educational use unless a `LICENSE` file is added.
