@@ -1,0 +1,5 @@
+CREATE ROLE bi_readonly WITH LOGIN PASSWORD 'changeme';
+GRANT CONNECT ON DATABASE bi_assistant_db TO bi_readonly;
+GRANT USAGE ON SCHEMA public TO bi_readonly;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO bi_readonly;
+ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO bi_readonly;

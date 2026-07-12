@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{{ title }}</title>
+</head>
+<body style="font-family: Helvetica, Arial, sans-serif; color: #333333; margin: 30px;">
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="border: 0; padding: 0 0 6px 0;">
+        <h1 style="font-size: 22px; margin: 0 0 6px 0;">{{ title }}</h1>
+        <div style="color: #666666; font-size: 11px;">Generated: {{ timestamp }}</div>
+      </td>
+    </tr>
+  </table>
+
+  <div style="margin-top: 20px; margin-bottom: 18px;">
+    <div style="font-size: 15px; font-weight: bold; border-bottom: 1px solid #dddddd; padding-bottom: 3px; margin-bottom: 6px;">Question</div>
+    <div style="font-size: 12px; line-height: 1.4;">{{ question }}</div>
+  </div>
+
+  {% if chart_base64 %}
+  <div style="margin-top: 10px; margin-bottom: 18px;">
+    <div style="font-size: 15px; font-weight: bold; border-bottom: 1px solid #dddddd; padding-bottom: 3px; margin-bottom: 8px;">Chart</div>
+    <img src="data:image/png;base64,{{ chart_base64 }}" alt="Chart" style="width: 100%; border: 1px solid #cccccc;">
+  </div>
+  {% endif %}
+
+  {% if forecast_data %}
+  <table style="width: 100%; border-collapse: collapse; margin-bottom: 18px; background-color: #f7f7f7;">
+    <tr>
+      <td colspan="2" style="border: 1px solid #dddddd; padding: 8px; font-size: 15px; font-weight: bold;">Forecast</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #dddddd; padding: 6px; width: 40%; font-weight: bold;">Next month total</td>
+      <td style="border: 1px solid #dddddd; padding: 6px;">{{ forecast_data.next_month_total }}</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #dddddd; padding: 6px; font-weight: bold;">Method</td>
+      <td style="border: 1px solid #dddddd; padding: 6px;">{{ forecast_data.method }}</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #dddddd; padding: 6px; font-weight: bold;">Confidence</td>
+      <td style="border: 1px solid #dddddd; padding: 6px;">{{ forecast_data.confidence }}</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #dddddd; padding: 6px; font-weight: bold;">Range</td>
+      <td style="border: 1px solid #dddddd; padding: 6px;">{{ forecast_data.next_month_lower }} - {{ forecast_data.next_month_upper }}</td>
+    </tr>
+  </table>
+  {% endif %}
+
+  <div style="margin-bottom: 18px;">
+    <div style="font-size: 15px; font-weight: bold; border-bottom: 1px solid #dddddd; padding-bottom: 3px; margin-bottom: 6px;">Insights</div>
+    <div style="font-size: 12px; line-height: 1.4;">{{ insight_text }}</div>
+  </div>
+
+  <div style="margin-bottom: 18px;">
+    <div style="font-size: 15px; font-weight: bold; border-bottom: 1px solid #dddddd; padding-bottom: 3px; margin-bottom: 6px;">Recommendations</div>
+    <div style="font-size: 12px; line-height: 1.4;">{{ recommendations }}</div>
+  </div>
+</body>
+</html>

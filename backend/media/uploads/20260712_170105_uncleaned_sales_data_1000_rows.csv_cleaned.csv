@@ -1,0 +1,1001 @@
+order_id,date,customer,product,category,quantity,unit_price,discount,region,salesperson,payment_method,notes
+1001.0,2026-06-13,Ivy,Lamp,Furniture,2.0,1500.0,0.2,West,Vikram,Card,Urgent
+1002.0,2026-06-28,Ivy,Mouse,Electronics,7.0,750.0,0.2,North,Vikram,Cash,Nan
+1003.0,2026-01-12,Jack,Chair,Furniture,5.0,3500.0,0.0,South,Neha,Upi,Duplicate?
+1004.0,2026-02-26,Bob,Printer,Electronics,2.0,8500.0,0.15,South,Anita,Upi,Duplicate?
+1005.0,2026-04-20,Mia,Table,Furniture,2.0,15000.0,0.2,West,Raj,Card,Duplicate?
+1006.0,2026-03-10,Kim,Printer,Electronics,9.0,8500.0,0.2,South,Raj,Upi,Missing Info
+1007.0,2026-01-05,Liam,Laptop,Electronics,4.0,55000.0,0.2,West,Anita,Upi,Duplicate?
+1008.0,2026-06-05,Grace,Printer,Electronics,7.0,8500.0,0.05,South,Raj,Card,Nan
+1009.0,2026-02-28,Kim,Monitor,Electronics,9.0,12000.0,0.15,West,Neha,Net Banking,Nan
+1010.0,2026-06-22,David,Mouse,Electronics,4.0,750.0,0.0,North,Raj,Card,Urgent
+1011.0,2026-02-12,Sophia,Chair,Furniture,1.0,3500.0,0.2,South,Raj,Card,Returned
+1012.0,,Frank,Mouse,Electronics,10.0,750.0,0.2,West,Vikram,Upi,Urgent
+1013.0,2026-06-21,Henry,Table,Furniture,1000.0,15000.0,0.0,East,Vikram,Card,Urgent
+1014.0,2026-04-05,Olivia,Pen,Stationery,-5.0,20.0,0.05,South,Anita,Upi,Urgent
+1015.0,2026-06-25,Ivy,Laptop,Electronics,2.0,55000.0,0.1,West,Raj,Card,Urgent
+1016.0,2026-05-20,Eva,Laptop,Electronics,6.0,55000.0,0.15,South,Anita,Net Banking,Nan
+1017.0,2026-02-15,Kim,Monitor,Electronics,5.0,,0.15,West,Anita,Cash,Nan
+1018.0,2026-06-18,Kim,Desk,Furniture,9.0,7000.0,0.1,East,Neha,Upi,Returned
+1019.0,2026-04-22,David,Chair,Furniture,1.0,3500.0,0.05,East,Raj,Upi,Duplicate?
+1020.0,2026-03-21,Kim,Chair,Furniture,7.0,3500.0,0.0,East,Neha,Cash,Duplicate?
+,2026-05-02,Frank,Notebook,Stationery,6.0,50.0,0.05,West,Raj,Net Banking,Missing Info
+1022.0,2026-06-11,Mia,Laptop,Electronics,2.0,55000.0,0.2,West,Neha,Upi,Missing Info
+1023.0,2026-06-06,Noah,Table,Furniture,8.0,15000.0,0.05,East,Vikram,Upi,Duplicate?
+1024.0,2026-01-21,Henry,Chair,Furniture,7.0,3500.0,0.05,West,Vikram,Upi,Missing Info
+1025.0,2026-04-18,Henry,Chair,Furniture,6.0,3500.0,0.2,North,Neha,Cash,Missing Info
+1026.0,,Kim,Chair,Furniture,5.0,3500.0,0.2,South,Raj,Card,Urgent
+1027.0,2026-02-21,Eva,Monitor,Electronics,8.0,12000.0,0.0,East,Raj,Upi,Duplicate?
+1028.0,2026-06-23,Mia,Pen,Stationery,4.0,20.0,0.2,West,Raj,Upi,Nan
+1029.0,2026-04-18,David,Table,Furniture,3.0,15000.0,0.2,East,Anita,Card,Returned
+1030.0,2026-04-26,Olivia,Table,Furniture,6.0,15000.0,0.1,South,Neha,Net Banking,Duplicate?
+1031.0,2026-03-03,Sophia,Chair,Furniture,4.0,3500.0,0.2,East,Anita,Card,Urgent
+1032.0,2026-03-22,Frank,Notebook,Stationery,9.0,50.0,1.2,South,Raj,Upi,Urgent
+1033.0,2026-06-13,Sophia,Table,Furniture,8.0,15000.0,0.0,North,Vikram,Card,Urgent
+1034.0,2026-01-31,Noah,Lamp,Furniture,7.0,1500.0,0.2,North,Anita,Cash,Returned
+1035.0,2026-06-19,Nan,Table,Furniture,10.0,15000.0,0.0,South,Anita,Cash,Returned
+1036.0,2026-02-06,Jack,Table,Furniture,2.0,15000.0,0.15,West,Vikram,Card,Nan
+1037.0,2026-02-28,Alice,Laptop,Electronics,3.0,55000.0,0.15,West,Raj,Cash,Returned
+1038.0,2026-04-16,Jack,Laptop,Electronics,8.0,55000.0,0.0,West,Vikram,Net Banking,Missing Info
+1039.0,2026-01-14,Eva,Mouse,Electronics,1.0,750.0,0.2,North,Raj,Cash,Missing Info
+1040.0,2026-03-16,Ivy,Table,Furniture,9.0,15000.0,0.0,West,Vikram,Card,Returned
+1041.0,2026-03-18,Sophia,Desk,Furniture,9.0,7000.0,0.05,West,Neha,Net Banking,Missing Info
+1042.0,2026-06-19,Eva,Notebook,Stationery,6.0,50.0,0.05,South,Vikram,Upi,Duplicate?
+1043.0,2026-06-27,Charlie,Chair,Furniture,6.0,3500.0,0.05,South,Neha,Card,Nan
+1044.0,2026-04-24,Jack,Printer,Electronics,6.0,8500.0,0.05,West,Anita,Net Banking,Duplicate?
+1045.0,2026-02-06,Ivy,Table,Furniture,5.0,15000.0,0.15,East,Neha,Net Banking,Nan
+1046.0,2026-03-02,Liam,Pen,Stationery,7.0,20.0,0.2,East,Anita,Upi,Urgent
+1047.0,2026-06-12,Ivy,Keyboard,Electronics,2.0,1200.0,0.05,West,Anita,Upi,Duplicate?
+1048.0,2026-05-09,Frank,Printer,Electronics,6.0,8500.0,0.15,East,Neha,Card,Returned
+1049.0,2026-05-18,Liam,Pen,Stationery,6.0,20.0,0.2,West,Vikram,Net Banking,Nan
+1050.0,2026-05-02,Jack,Lamp,Furniture,3.0,1500.0,0.2,West,Neha,Net Banking,Returned
+1051.0,2026-01-09,Grace,Mouse,Electronics,6.0,750.0,0.0,North,Raj,Card,Returned
+1052.0,2026-03-04,Grace,Monitor,Electronics,4.0,,0.05,South,Raj,Cash,Nan
+1053.0,2026-04-02,Henry,Keyboard,Electronics,7.0,1200.0,0.0,North,Vikram,Net Banking,Nan
+1054.0,2026-01-16,Mia,Table,Furniture,2.0,15000.0,0.2,East,Neha,Card,Nan
+1055.0,2026-06-17,Grace,Table,Furniture,7.0,15000.0,0.05,North,Raj,Net Banking,Nan
+1056.0,2026-04-06,Bob,Mouse,Electronics,7.0,750.0,0.1,South,Neha,Cash,Nan
+1057.0,2026-03-31,Liam,Chair,Furniture,9.0,3500.0,0.1,East,Vikram,Card,Urgent
+1058.0,2026-02-06,Mia,Mouse,Electronics,9.0,750.0,0.2,South,Raj,Card,Returned
+1059.0,2026-04-24,Sophia,Lamp,Furniture,2.0,1500.0,0.1,,Vikram,Cash,Urgent
+1060.0,2026-03-07,David,Chair,Furniture,9.0,3500.0,0.0,North,Neha,Net Banking,Missing Info
+1061.0,2026-03-16,Alice,Table,Furniture,6.0,15000.0,0.15,South,Anita,Card,Duplicate?
+1062.0,2026-06-12,Grace,Pen,Stationery,3.0,20.0,0.0,West,Neha,Upi,Returned
+1063.0,2026-02-08,Sophia,Laptop,Electronics,6.0,55000.0,0.0,North,Neha,Net Banking,Duplicate?
+1064.0,2026-05-22,Bob,Desk,Furniture,10.0,7000.0,0.1,South,Neha,Net Banking,Duplicate?
+1065.0,2026-05-14,Liam,Desk,Furniture,10.0,7000.0,0.15,South,Anita,Upi,Returned
+1066.0,2026-06-17,Mia,Lamp,Furniture,7.0,1500.0,0.2,,Vikram,Cash,Urgent
+1067.0,2026-03-29,Sophia,Printer,Electronics,2.0,8500.0,0.2,South,Anita,Net Banking,Nan
+1068.0,2026-04-16,Henry,Table,Furniture,4.0,15000.0,0.1,West,Vikram,Net Banking,Duplicate?
+1069.0,2026-05-16,Frank,Printer,Electronics,1.0,8500.0,0.0,East,Anita,Net Banking,Nan
+1070.0,2026-02-26,Liam,Desk,Furniture,4.0,7000.0,0.1,East,Neha,Cash,Missing Info
+1071.0,2026-04-25,Charlie,Notebook,Stationery,9.0,50.0,0.2,West,Raj,Cash,Urgent
+1072.0,2026-03-16,Liam,Mouse,Electronics,9.0,750.0,0.2,North,Vikram,Upi,Nan
+1073.0,2026-04-02,Liam,Notebook,Stationery,6.0,50.0,0.15,South,Raj,Net Banking,Nan
+1074.0,2026-03-17,Grace,Chair,Furniture,9.0,3500.0,0.0,North,Neha,Net Banking,Missing Info
+1075.0,2026-04-09,Frank,Lamp,Furniture,5.0,1500.0,0.2,East,Vikram,Net Banking,Duplicate?
+1076.0,2026-04-20,Olivia,Desk,Furniture,10.0,7000.0,0.15,South,Anita,Net Banking,Nan
+1077.0,2026-02-02,Liam,Pen,Stationery,8.0,20.0,0.15,North,Anita,Net Banking,Duplicate?
+1078.0,2026-04-10,David,Notebook,Stationery,5.0,50.0,0.05,North,Vikram,Upi,Nan
+1079.0,2026-05-21,Jack,Pen,Stationery,3.0,20.0,0.15,East,Anita,Card,Nan
+1080.0,2026-03-21,Sophia,Mouse,Electronics,3.0,750.0,0.2,South,Raj,Card,Duplicate?
+1081.0,2026-02-09,Frank,Lamp,Furniture,5.0,1500.0,0.1,South,Anita,Cash,Duplicate?
+1082.0,2026-06-04,Bob,Pen,Stationery,10.0,20.0,0.2,West,Neha,Upi,Missing Info
+1083.0,2026-01-19,Frank,Notebook,Stationery,3.0,50.0,0.05,North,Neha,Card,Returned
+1084.0,2026-04-26,David,Chair,Furniture,4.0,3500.0,0.05,West,Vikram,Net Banking,Nan
+1085.0,2026-01-24,Olivia,Laptop,Electronics,5.0,55000.0,0.0,East,Vikram,Card,Missing Info
+1086.0,2026-01-14,Grace,Table,Furniture,9.0,15000.0,0.15,East,Anita,Net Banking,Duplicate?
+1087.0,2026-01-11,Kim,Lamp,Furniture,3.0,1500.0,0.1,West,Vikram,Net Banking,Nan
+1088.0,2026-04-05,David,Pen,Stationery,1.0,20.0,0.05,South,Neha,Cash,Urgent
+1089.0,2026-01-09,David,Chair,Furniture,4.0,3500.0,0.0,East,Neha,Net Banking,Returned
+1090.0,2026-02-14,Kim,Pen,Stationery,5.0,20.0,0.1,West,Vikram,Upi,Returned
+1091.0,2026-02-01,Mia,Keyboard,Electronics,5.0,1200.0,0.15,East,Vikram,Cash,Nan
+1092.0,2026-06-07,Henry,Pen,Stationery,4.0,20.0,0.0,South,Neha,Net Banking,Urgent
+1093.0,2026-03-15,Bob,Lamp,Furniture,1.0,1500.0,0.15,East,Raj,Upi,Duplicate?
+1094.0,2026-06-04,Kim,Table,Furniture,3.0,15000.0,0.15,North,Vikram,Cash,Urgent
+1095.0,2026-06-06,Mia,Pen,Stationery,2.0,20.0,0.05,East,Raj,Upi,Returned
+1096.0,2026-06-27,David,Printer,Electronics,2.0,8500.0,0.15,East,Neha,Cash,Urgent
+1097.0,2026-06-24,Charlie,Notebook,Stationery,2.0,50.0,0.1,South,Neha,Card,Duplicate?
+1098.0,2026-04-25,Olivia,Lamp,Furniture,8.0,1500.0,0.05,East,Raj,Card,Missing Info
+1099.0,2026-01-09,Frank,Pen,Stationery,7.0,20.0,0.0,South,Vikram,Card,Urgent
+1100.0,2026-05-18,Nan,Laptop,Electronics,5.0,55000.0,0.15,North,Neha,Card,Urgent
+1101.0,2026-02-22,Olivia,Laptop,Electronics,7.0,55000.0,0.1,East,Vikram,Cash,Returned
+1102.0,2026-02-06,Henry,Notebook,Stationery,3.0,50.0,0.15,West,Vikram,Net Banking,Urgent
+1103.0,2026-05-18,Henry,Laptop,Electronics,9.0,55000.0,0.1,East,Anita,Card,Returned
+1104.0,2026-04-07,Bob,Pen,Stationery,9.0,20.0,0.05,North,Neha,Cash,Duplicate?
+1105.0,2026-06-30,Henry,Lamp,Furniture,6.0,1500.0,0.15,South,Neha,Card,Duplicate?
+1106.0,2026-02-26,Alice,Chair,Furniture,5.0,3500.0,0.1,West,Vikram,Cash,Urgent
+1107.0,2026-05-20,Bob,Pen,Stationery,1.0,20.0,0.0,North,Neha,Net Banking,Nan
+1108.0,2026-01-02,Noah,Printer,Electronics,1.0,8500.0,0.0,East,Vikram,Net Banking,Nan
+1109.0,2026-04-06,Olivia,Pen,Stationery,2.0,20.0,0.2,South,Neha,Upi,Duplicate?
+1110.0,2026-01-25,Bob,Notebook,Stationery,8.0,50.0,0.0,North,Anita,Net Banking,Nan
+1111.0,2026-03-18,Henry,Lamp,Furniture,6.0,1500.0,0.1,North,Neha,Upi,Nan
+1112.0,2026-06-12,Olivia,Chair,Furniture,3.0,3500.0,0.0,South,Vikram,Upi,Nan
+1113.0,2026-01-24,Olivia,Keyboard,Electronics,7.0,,0.1,East,Raj,Upi,Missing Info
+1114.0,2026-04-10,Henry,Keyboard,Electronics,5.0,1200.0,0.15,South,Neha,Cash,Missing Info
+1115.0,2026-01-28,Alice,Desk,Furniture,8.0,7000.0,0.1,West,Neha,Upi,Returned
+1116.0,2026-06-27,Henry,Desk,Furniture,2.0,7000.0,0.0,South,Vikram,Card,Missing Info
+1117.0,2026-06-22,Jack,Chair,Furniture,2.0,3500.0,0.15,East,Raj,Card,Urgent
+1118.0,2026-06-18,Frank,Pen,Stationery,7.0,20.0,0.05,South,Neha,Net Banking,Duplicate?
+1119.0,2026-06-26,Liam,Mouse,Electronics,2.0,750.0,0.2,West,Neha,Upi,Nan
+1120.0,2026-03-18,Alice,Keyboard,Electronics,4.0,1200.0,0.15,West,Anita,Net Banking,Duplicate?
+1121.0,2026-04-20,Grace,Mouse,Electronics,10.0,750.0,0.1,East,Neha,Card,Returned
+1122.0,2026-04-01,Frank,Notebook,Stationery,10.0,50.0,0.05,South,Neha,Cash,Missing Info
+1123.0,2026-06-12,Frank,Desk,Furniture,8.0,7000.0,0.15,West,Neha,Net Banking,Missing Info
+1124.0,2026-05-06,Alice,Monitor,Electronics,9.0,12000.0,0.2,East,Raj,Net Banking,Duplicate?
+1125.0,2026-02-25,David,Laptop,Electronics,8.0,55000.0,0.05,East,Neha,Cash,Duplicate?
+1126.0,2026-02-05,Grace,Notebook,Stationery,9.0,50.0,0.2,North,Neha,Card,Returned
+1127.0,2026-06-17,Eva,Pen,Stationery,7.0,20.0,0.0,East,Neha,Upi,Duplicate?
+1128.0,2026-01-01,Charlie,Desk,Furniture,2.0,7000.0,0.1,South,Neha,Upi,Nan
+1129.0,2026-01-12,Olivia,Table,Furniture,1.0,15000.0,0.1,East,Vikram,Upi,Nan
+1130.0,2026-04-06,Frank,Monitor,Electronics,1000.0,12000.0,0.05,North,Raj,Net Banking,Urgent
+1131.0,,Charlie,Printer,Electronics,3.0,8500.0,0.05,South,Anita,Cash,Missing Info
+1132.0,2026-06-07,Grace,Notebook,Stationery,7.0,50.0,0.05,East,Raj,Upi,Urgent
+1133.0,2026-05-13,Grace,Monitor,Electronics,8.0,12000.0,0.0,South,Neha,Upi,Duplicate?
+1134.0,2026-06-24,Nan,Mouse,Electronics,1.0,750.0,0.2,West,Anita,Upi,Nan
+1135.0,2026-03-21,Eva,Pen,Stationery,2.0,20.0,0.15,North,Anita,Card,Nan
+1136.0,2026-02-05,Frank,Printer,Electronics,3.0,8500.0,0.0,North,Raj,Net Banking,Missing Info
+1137.0,2026-05-11,Sophia,Mouse,Electronics,10.0,,0.0,West,Anita,Card,Duplicate?
+1138.0,2026-06-17,Kim,Mouse,Electronics,10.0,750.0,0.0,West,Vikram,Upi,Nan
+1139.0,2026-05-22,Liam,Notebook,Stationery,4.0,50.0,0.2,North,Raj,Cash,Duplicate?
+1140.0,2026-03-30,Alice,Printer,Electronics,2.0,8500.0,0.05,South,Neha,Upi,Missing Info
+1141.0,2026-01-22,Eva,Laptop,Electronics,7.0,55000.0,0.15,East,Anita,Card,Urgent
+1142.0,2026-02-04,David,Chair,Furniture,2.0,3500.0,0.0,East,Raj,Cash,Returned
+1143.0,2026-02-07,Henry,Printer,Electronics,5.0,8500.0,0.2,South,Raj,Cash,Urgent
+1144.0,2026-02-20,Liam,Notebook,Stationery,5.0,50.0,0.05,East,Neha,Card,Urgent
+1145.0,2026-05-27,Mia,Desk,Furniture,4.0,7000.0,0.2,West,Neha,Card,Nan
+1146.0,2026-03-13,Noah,Pen,Stationery,9.0,20.0,0.15,East,Anita,Card,Returned
+1147.0,2026-06-02,Ivy,Notebook,Stationery,4.0,50.0,0.0,West,Anita,Cash,Urgent
+1148.0,2026-06-01,Liam,Notebook,Stationery,10.0,50.0,0.2,North,Anita,Card,Duplicate?
+1149.0,2026-05-03,Eva,Desk,Furniture,1.0,7000.0,0.1,West,Vikram,Upi,Returned
+1150.0,2026-02-04,Noah,Keyboard,Electronics,9.0,1200.0,0.05,East,Raj,Net Banking,Duplicate?
+1151.0,2026-01-09,Kim,Notebook,Stationery,2.0,50.0,0.05,East,Vikram,Cash,Urgent
+1152.0,2026-06-27,David,Chair,Furniture,3.0,3500.0,0.15,South,Raj,Card,Returned
+1153.0,2026-01-06,David,Mouse,Electronics,9.0,750.0,0.0,West,Raj,Upi,Urgent
+1154.0,2026-02-18,Ivy,Chair,Furniture,10.0,,0.0,West,Raj,Cash,Urgent
+1155.0,2026-06-13,Charlie,Table,Furniture,8.0,15000.0,0.15,East,Vikram,Cash,Returned
+1156.0,2026-05-25,Charlie,Notebook,Stationery,4.0,50.0,0.15,East,Raj,Cash,Nan
+1157.0,2026-04-25,Frank,Chair,Furniture,2.0,3500.0,0.1,North,Neha,Upi,Returned
+1158.0,2026-05-14,Alice,Chair,Furniture,2.0,3500.0,0.0,East,Vikram,Net Banking,Returned
+1159.0,2026-04-09,Sophia,Notebook,Stationery,7.0,50.0,0.05,East,Neha,Card,Urgent
+1160.0,2026-02-04,Olivia,Notebook,Stationery,2.0,50.0,0.1,South,Neha,Cash,Duplicate?
+1161.0,2026-05-26,Grace,Desk,Furniture,4.0,7000.0,0.0,West,Neha,Upi,Returned
+1162.0,2026-02-11,Ivy,Chair,Furniture,1.0,3500.0,0.05,North,Raj,Net Banking,Urgent
+1163.0,2026-06-15,Alice,Pen,Stationery,5.0,20.0,0.2,,Vikram,Upi,Returned
+1164.0,2026-06-25,Charlie,Printer,Electronics,5.0,8500.0,0.05,West,Anita,Card,Missing Info
+1165.0,2026-03-17,Noah,Notebook,Stationery,4.0,50.0,0.1,South,Neha,Cash,Returned
+1166.0,2026-05-24,Frank,Monitor,Electronics,6.0,12000.0,0.2,West,Raj,Net Banking,Urgent
+1167.0,2026-05-09,Mia,Keyboard,Electronics,3.0,1200.0,0.05,North,Anita,Upi,Nan
+1168.0,2026-01-02,Grace,Table,Furniture,2.0,15000.0,0.0,East,Vikram,Cash,Nan
+1169.0,2026-06-23,Henry,Chair,Furniture,9.0,3500.0,0.2,South,Neha,Upi,Urgent
+1170.0,2026-02-12,Mia,Monitor,Electronics,1.0,12000.0,0.1,North,Raj,Card,Nan
+1171.0,2026-04-17,David,Pen,Stationery,1.0,20.0,0.05,North,Raj,Net Banking,Urgent
+1172.0,2026-06-05,Ivy,Chair,Furniture,5.0,3500.0,1.2,North,Neha,Cash,Nan
+1173.0,2026-11-05,Ivy,Printer,Electronics,8.0,8500.0,0.1,,Anita,Cash,Returned
+1174.0,2026-04-02,Ivy,Keyboard,Electronics,2.0,1200.0,0.15,North,Raj,Cash,Nan
+1175.0,2026-04-17,Sophia,Chair,Furniture,6.0,3500.0,0.15,West,Raj,Upi,Returned
+1176.0,2026-01-04,Henry,Lamp,Furniture,10.0,1500.0,0.15,,Anita,Net Banking,Missing Info
+1177.0,,Kim,Monitor,Electronics,9.0,12000.0,0.15,East,Neha,Card,Nan
+1178.0,2026-04-14,Alice,Pen,Stationery,5.0,20.0,0.0,East,Neha,Upi,Missing Info
+1179.0,2026-01-30,Henry,Printer,Electronics,9.0,8500.0,0.15,South,Neha,Cash,Missing Info
+1180.0,2026-02-18,David,Pen,Stationery,10.0,20.0,1.2,North,Neha,Net Banking,Duplicate?
+1181.0,2026-02-15,Frank,Notebook,Stationery,10.0,50.0,0.05,East,Anita,Cash,Missing Info
+1182.0,2026-06-04,Jack,Lamp,Furniture,4.0,1500.0,0.05,East,Vikram,Net Banking,Duplicate?
+1183.0,2026-05-27,Noah,Chair,Furniture,1.0,3500.0,0.05,South,Vikram,Cash,Duplicate?
+1184.0,2026-01-09,Olivia,Monitor,Electronics,9.0,12000.0,0.0,East,Raj,Card,Returned
+1185.0,2026-02-21,Olivia,Pen,Stationery,6.0,20.0,0.1,North,Anita,Card,Missing Info
+1186.0,2026-01-11,Ivy,Desk,Furniture,8.0,7000.0,0.2,East,Vikram,Cash,Urgent
+1187.0,2026-05-14,Noah,Monitor,Electronics,6.0,12000.0,0.2,North,Vikram,Net Banking,Urgent
+1188.0,2026-06-14,Henry,Mouse,Electronics,7.0,750.0,0.2,North,Anita,Upi,Duplicate?
+1189.0,2026-01-22,Frank,Pen,Stationery,2.0,20.0,0.05,West,Raj,Cash,Nan
+1190.0,2026-04-28,Bob,Lamp,Furniture,2.0,1500.0,0.15,North,Raj,Card,Nan
+1191.0,2026-04-02,David,Printer,Electronics,8.0,8500.0,0.15,East,Anita,Upi,Returned
+1192.0,2026-01-03,Eva,Lamp,Furniture,9.0,1500.0,0.15,South,Anita,Upi,Urgent
+1193.0,2026-01-30,Bob,Table,Furniture,9.0,15000.0,0.1,South,Raj,Cash,Returned
+1194.0,2026-05-05,Jack,Desk,Furniture,7.0,7000.0,0.1,East,Neha,Net Banking,Returned
+1195.0,2026-03-20,David,Keyboard,Electronics,9.0,1200.0,0.2,West,Anita,Card,Duplicate?
+1196.0,2026-03-08,Sophia,Notebook,Stationery,5.0,50.0,0.05,South,Anita,Net Banking,Urgent
+1197.0,2026-02-15,Eva,Monitor,Electronics,8.0,12000.0,0.1,North,Vikram,Card,Duplicate?
+1198.0,2026-06-12,Ivy,Chair,Furniture,6.0,3500.0,0.05,East,Neha,Card,Duplicate?
+1199.0,2026-02-05,Henry,Keyboard,Electronics,3.0,1200.0,0.0,South,Neha,Card,Urgent
+1200.0,2026-01-12,Frank,Keyboard,Electronics,1.0,1200.0,0.0,East,Anita,Net Banking,Duplicate?
+1201.0,2026-05-01,Frank,Notebook,Stationery,3.0,50.0,0.2,West,Raj,Cash,Duplicate?
+1202.0,2026-05-10,Eva,Notebook,Stationery,1.0,50.0,0.05,West,Vikram,Card,Duplicate?
+1203.0,2026-04-20,Sophia,Notebook,Stationery,2.0,50.0,0.2,,Raj,Card,Duplicate?
+1204.0,2026-01-02,Grace,Keyboard,Electronics,7.0,1200.0,0.1,South,Neha,Cash,Returned
+1205.0,2026-05-24,Ivy,Chair,Furniture,3.0,3500.0,0.05,East,Raj,Cash,Missing Info
+1206.0,2026-12-06,Eva,Printer,Electronics,4.0,8500.0,0.2,North,Anita,Net Banking,Missing Info
+1207.0,2026-01-03,Jack,Monitor,Electronics,10.0,,0.05,West,Neha,Net Banking,Duplicate?
+1208.0,2026-02-21,Charlie,Lamp,Furniture,10.0,1500.0,0.15,West,Raj,Upi,Returned
+1209.0,2026-01-30,Ivy,Table,Furniture,7.0,15000.0,0.15,West,Raj,Net Banking,Urgent
+1210.0,2026-06-23,Kim,Printer,Electronics,4.0,8500.0,0.05,East,Anita,Net Banking,Urgent
+1211.0,2026-03-02,Ivy,Notebook,Stationery,6.0,50.0,1.2,North,Vikram,Upi,Missing Info
+1212.0,2026-05-28,Sophia,Chair,Furniture,4.0,3500.0,0.0,South,Raj,Net Banking,Returned
+1213.0,2026-06-26,Mia,Printer,Electronics,3.0,8500.0,0.15,East,Neha,Upi,Missing Info
+1214.0,2026-02-16,Henry,Lamp,Furniture,7.0,1500.0,0.0,East,Vikram,Upi,Duplicate?
+1215.0,2026-05-26,Frank,Pen,Stationery,2.0,20.0,0.1,East,Anita,Cash,Returned
+1216.0,2026-04-01,Sophia,Notebook,Stationery,5.0,50.0,0.15,North,Vikram,Cash,Returned
+1217.0,2026-03-23,Ivy,Desk,Furniture,10.0,7000.0,0.05,North,Neha,Card,Nan
+1218.0,2026-01-17,Sophia,Mouse,Electronics,2.0,750.0,0.05,South,Anita,Card,Nan
+1219.0,2026-06-19,Kim,Printer,Electronics,9.0,8500.0,0.2,East,Neha,Cash,Nan
+1220.0,2026-04-24,Nan,Keyboard,Electronics,6.0,1200.0,1.2,West,Anita,Card,Duplicate?
+1221.0,2026-04-06,Noah,Chair,Furniture,7.0,3500.0,0.2,East,Vikram,Net Banking,Urgent
+1222.0,2026-01-18,Jack,Notebook,Stationery,,50.0,0.05,South,Raj,Cash,Nan
+1223.0,2026-02-08,Kim,Desk,Furniture,8.0,7000.0,0.1,West,Vikram,Net Banking,Nan
+1224.0,2026-02-01,Henry,Laptop,Electronics,4.0,55000.0,0.1,North,Raj,Upi,Missing Info
+1225.0,2026-06-13,Liam,Mouse,Electronics,4.0,750.0,1.2,North,Neha,Cash,Returned
+1226.0,2026-01-23,Sophia,Pen,Stationery,1.0,20.0,0.05,East,Neha,Cash,Nan
+1227.0,2026-06-26,Eva,Lamp,Furniture,5.0,1500.0,0.15,South,Anita,Net Banking,Returned
+1228.0,2026-03-09,Olivia,Keyboard,Electronics,1.0,1200.0,0.2,West,Anita,Upi,Returned
+1229.0,2026-04-15,David,Keyboard,Electronics,3.0,1200.0,0.15,East,Anita,Card,Nan
+1230.0,2026-02-23,Charlie,Chair,Furniture,6.0,3500.0,0.1,North,Anita,Net Banking,Urgent
+1231.0,2026-02-19,Henry,Lamp,Furniture,7.0,1500.0,0.15,South,Vikram,Cash,Duplicate?
+1232.0,2026-06-03,Liam,Desk,Furniture,7.0,7000.0,0.05,East,Neha,Net Banking,Missing Info
+1233.0,2026-01-01,Jack,Printer,Electronics,1.0,,0.1,South,Neha,Upi,Urgent
+1234.0,2026-02-05,Henry,Chair,Furniture,10.0,3500.0,0.2,East,Neha,Card,Nan
+1235.0,2026-03-27,Noah,Monitor,Electronics,10.0,12000.0,0.1,South,Neha,Net Banking,Duplicate?
+1236.0,2026-05-28,Henry,Desk,Furniture,2.0,7000.0,0.15,South,Anita,Net Banking,Missing Info
+1237.0,2026-06-16,Henry,Pen,Stationery,10.0,20.0,0.2,South,Neha,Cash,Missing Info
+1238.0,2026-01-12,Henry,Mouse,Electronics,2.0,750.0,1.2,North,Neha,Card,Returned
+1239.0,2026-02-23,Grace,Table,Furniture,10.0,,0.2,East,Vikram,Cash,Duplicate?
+1240.0,2026-11-03,Charlie,Pen,Stationery,,20.0,0.05,North,Neha,Card,Urgent
+1241.0,2026-02-20,Olivia,Lamp,Furniture,5.0,1500.0,0.1,East,Vikram,Net Banking,Nan
+1242.0,2026-05-23,Henry,Mouse,Electronics,7.0,750.0,0.2,East,Anita,Cash,Urgent
+1243.0,2026-05-29,Grace,Lamp,Furniture,3.0,1500.0,0.05,North,Anita,Card,Returned
+1244.0,2026-04-16,Jack,Printer,Electronics,3.0,8500.0,0.1,South,Raj,Upi,Nan
+1245.0,2026-06-26,Eva,Desk,Furniture,3.0,7000.0,0.0,South,Anita,Cash,Nan
+1246.0,2026-02-15,Olivia,Table,Furniture,4.0,15000.0,0.15,North,Neha,Net Banking,Nan
+1247.0,2026-03-04,Mia,Pen,Stationery,1.0,20.0,0.05,North,Anita,Net Banking,Missing Info
+1248.0,2026-01-24,David,Lamp,Furniture,3.0,1500.0,0.05,East,Anita,Card,Nan
+1249.0,2026-01-30,Liam,Lamp,Furniture,10.0,1500.0,0.2,South,Anita,Card,Missing Info
+1250.0,2026-03-20,Olivia,Monitor,Electronics,1.0,12000.0,0.0,South,Neha,Net Banking,Missing Info
+1251.0,2026-04-24,Henry,Monitor,Electronics,1.0,12000.0,0.2,North,Neha,Cash,Urgent
+1252.0,2026-06-22,Frank,Laptop,Electronics,2.0,55000.0,0.2,North,Vikram,Upi,Duplicate?
+1253.0,2026-04-16,Grace,Pen,Stationery,9.0,20.0,0.1,East,Vikram,Cash,Duplicate?
+1254.0,2026-05-25,Sophia,Printer,Electronics,-1.0,8500.0,0.05,West,Vikram,Cash,Nan
+1255.0,2026-06-13,Jack,Lamp,Furniture,6.0,1500.0,0.0,East,Neha,Net Banking,Nan
+1256.0,2026-06-15,Eva,Desk,Furniture,8.0,7000.0,0.05,East,Vikram,Card,Urgent
+1257.0,2026-03-13,Kim,Notebook,Stationery,10.0,50.0,0.1,North,Anita,Upi,Missing Info
+1258.0,2026-03-19,Jack,Monitor,Electronics,2.0,12000.0,0.15,East,Raj,Cash,Urgent
+1259.0,2026-01-10,David,Notebook,Stationery,2.0,50.0,0.0,South,Anita,Upi,Returned
+1260.0,2026-05-17,Olivia,Mouse,Electronics,1.0,750.0,0.1,East,Anita,Card,Returned
+1261.0,2026-06-06,Olivia,Laptop,Electronics,2.0,55000.0,0.15,South,Raj,Net Banking,Duplicate?
+1262.0,2026-02-03,Olivia,Table,Furniture,8.0,15000.0,0.15,East,Vikram,Net Banking,Missing Info
+1263.0,2026-08-01,Liam,Desk,Furniture,10.0,7000.0,0.2,West,Neha,Cash,Duplicate?
+1264.0,2026-03-04,Sophia,Notebook,Stationery,7.0,50.0,0.0,West,Neha,Upi,Duplicate?
+1265.0,2026-01-25,Frank,Pen,Stationery,10.0,20.0,0.05,North,Anita,Net Banking,Duplicate?
+,2026-03-16,Olivia,Notebook,Stationery,5.0,50.0,1.2,West,Vikram,Card,Returned
+1267.0,2026-05-21,Alice,Printer,Electronics,1.0,8500.0,0.15,South,Anita,Net Banking,Returned
+1268.0,2026-04-17,Nan,Table,Furniture,7.0,15000.0,0.2,West,Neha,Net Banking,Returned
+1269.0,2026-02-27,Alice,Lamp,Furniture,5.0,1500.0,0.1,North,Vikram,Net Banking,Duplicate?
+1270.0,2026-01-21,Charlie,Pen,Stationery,2.0,20.0,0.2,West,Vikram,Net Banking,Returned
+1271.0,2026-03-17,Bob,Notebook,Stationery,5.0,50.0,0.2,South,Vikram,Upi,Urgent
+1272.0,2026-06-07,Ivy,Notebook,Stationery,3.0,50.0,0.05,East,Anita,Cash,Missing Info
+1273.0,2026-04-16,Henry,Notebook,Stationery,6.0,50.0,0.15,South,Neha,Net Banking,Returned
+1274.0,2026-02-07,Noah,Pen,Stationery,6.0,20.0,0.15,East,Vikram,Card,Returned
+1275.0,2026-06-17,Olivia,Notebook,Stationery,4.0,50.0,0.05,North,Neha,Upi,Urgent
+1276.0,2026-03-14,Bob,Pen,Stationery,4.0,20.0,0.05,South,Anita,Upi,Returned
+1277.0,2026-04-30,Charlie,Chair,Furniture,6.0,3500.0,0.0,South,Neha,Cash,Duplicate?
+1278.0,2026-04-11,Sophia,Notebook,Stationery,2.0,50.0,0.05,West,Raj,Card,Missing Info
+1279.0,2026-03-10,Kim,Table,Furniture,8.0,15000.0,0.0,West,Vikram,Upi,Returned
+1280.0,2026-04-13,Liam,Table,Furniture,5.0,15000.0,0.15,East,Neha,Cash,Urgent
+1281.0,2026-01-10,Henry,Printer,Electronics,8.0,8500.0,0.0,West,Neha,Cash,Duplicate?
+1282.0,2026-03-01,Nan,Notebook,Stationery,1.0,50.0,0.0,North,Raj,Card,Missing Info
+1283.0,2026-06-02,Henry,Pen,Stationery,7.0,20.0,0.05,East,Vikram,Cash,Missing Info
+1284.0,2026-02-13,Frank,Mouse,Electronics,10.0,750.0,0.0,East,Neha,Cash,Urgent
+1285.0,2026-02-06,Olivia,Laptop,Electronics,10.0,55000.0,0.1,South,Raj,Upi,Duplicate?
+1286.0,2026-05-10,Grace,Pen,Stationery,8.0,20.0,0.05,West,Raj,Cash,Urgent
+1287.0,2026-01-08,David,Notebook,Stationery,6.0,50.0,0.05,South,Anita,Card,Missing Info
+1288.0,2026-05-30,Noah,Chair,Furniture,6.0,3500.0,0.05,East,Neha,Net Banking,Missing Info
+1289.0,2026-02-13,Henry,Pen,Stationery,10.0,20.0,0.2,West,Vikram,Card,Missing Info
+1290.0,2026-03-05,Noah,Keyboard,Electronics,10.0,1200.0,0.2,West,Raj,Net Banking,Missing Info
+1291.0,2026-03-03,Alice,Desk,Furniture,5.0,7000.0,0.15,North,Neha,Cash,Missing Info
+1292.0,2026-02-17,Nan,Pen,Stationery,2.0,20.0,0.2,North,Vikram,Card,Duplicate?
+1293.0,2026-06-22,Bob,Desk,Furniture,6.0,7000.0,0.1,West,Anita,Cash,Returned
+1294.0,2026-04-01,Noah,Table,Furniture,9.0,15000.0,0.1,North,Neha,Card,Nan
+1295.0,2026-04-11,Jack,Mouse,Electronics,3.0,750.0,0.2,West,Raj,Upi,Urgent
+1296.0,2026-01-17,Kim,Desk,Furniture,8.0,7000.0,0.05,East,Vikram,Upi,Nan
+1297.0,2026-02-07,Olivia,Lamp,Furniture,5.0,1500.0,0.05,East,Neha,Upi,Returned
+1298.0,2026-02-17,Bob,Table,Furniture,9.0,,0.15,East,Vikram,Upi,Missing Info
+1299.0,2026-03-16,Eva,Desk,Furniture,2.0,7000.0,0.15,East,Raj,Cash,Duplicate?
+1300.0,2026-05-15,Ivy,Pen,Stationery,2.0,20.0,0.0,South,Neha,Upi,Missing Info
+1301.0,2026-06-04,Liam,Monitor,Electronics,8.0,12000.0,0.15,North,Vikram,Net Banking,Duplicate?
+1302.0,,Charlie,Keyboard,Electronics,9.0,1200.0,0.1,East,Vikram,Net Banking,Duplicate?
+1303.0,2026-04-29,Alice,Pen,Stationery,8.0,20.0,0.05,West,Raj,Upi,Duplicate?
+1304.0,2026-05-04,Ivy,Mouse,Electronics,6.0,750.0,0.1,East,Vikram,Upi,Missing Info
+1305.0,2026-06-12,Liam,Mouse,Electronics,9.0,750.0,0.1,East,Vikram,Card,Duplicate?
+1306.0,2026-05-29,Eva,Table,Furniture,7.0,15000.0,0.05,North,Raj,Card,Urgent
+1307.0,2026-01-05,Jack,Notebook,Stationery,9.0,,0.0,South,Vikram,Cash,Urgent
+1308.0,2026-02-03,Noah,Table,Furniture,7.0,15000.0,0.0,East,Raj,Card,Duplicate?
+1309.0,2026-02-22,Grace,Printer,Electronics,10.0,8500.0,0.2,North,Anita,Upi,Urgent
+1310.0,2026-05-18,Grace,Notebook,Stationery,3.0,50.0,0.05,East,Raj,Cash,Missing Info
+1311.0,2026-04-03,Bob,Table,Furniture,10.0,15000.0,0.15,West,Vikram,Cash,Nan
+1312.0,2026-06-22,David,Mouse,Electronics,3.0,750.0,0.05,East,Neha,Card,Urgent
+1313.0,2026-04-19,Ivy,Pen,Stationery,7.0,20.0,0.05,East,Anita,Cash,Nan
+1314.0,2026-01-26,Charlie,Notebook,Stationery,6.0,50.0,0.15,West,Vikram,Upi,Duplicate?
+1315.0,2026-05-20,Noah,Chair,Furniture,8.0,3500.0,0.05,West,Raj,Net Banking,Duplicate?
+1316.0,2026-06-25,Sophia,Chair,Furniture,5.0,3500.0,0.1,South,Vikram,Card,Returned
+1317.0,2026-04-08,Liam,Monitor,Electronics,4.0,12000.0,0.05,East,Neha,Net Banking,Returned
+1318.0,2026-01-06,Alice,Notebook,Stationery,2.0,50.0,0.1,West,Raj,Cash,Returned
+1319.0,,Henry,Notebook,Stationery,2.0,50.0,0.1,East,Vikram,Net Banking,Duplicate?
+1320.0,2026-03-22,Mia,Lamp,Furniture,3.0,1500.0,0.15,West,Raj,Cash,Returned
+1321.0,2026-04-29,Eva,Chair,Furniture,6.0,3500.0,0.1,South,Raj,Cash,Urgent
+1322.0,2026-01-08,Jack,Pen,Stationery,1.0,20.0,0.2,West,Raj,Card,Returned
+1323.0,2026-06-04,Charlie,Pen,Stationery,2.0,20.0,0.2,East,Raj,Cash,Duplicate?
+1324.0,2026-02-01,Kim,Monitor,Electronics,7.0,12000.0,0.2,North,Neha,Net Banking,Urgent
+1325.0,2026-03-13,Eva,Laptop,Electronics,10.0,55000.0,0.05,East,Raj,Cash,Missing Info
+1326.0,,Ivy,Printer,Electronics,4.0,8500.0,0.15,North,Neha,Net Banking,Missing Info
+1327.0,2026-03-27,David,Desk,Furniture,7.0,7000.0,0.0,West,Anita,Card,Missing Info
+1328.0,2026-02-21,Kim,Pen,Stationery,3.0,20.0,0.05,East,Anita,Card,Missing Info
+1329.0,2026-04-05,Mia,Laptop,Electronics,9.0,55000.0,0.05,East,Vikram,Cash,Duplicate?
+1330.0,,Olivia,Monitor,Electronics,4.0,12000.0,0.15,East,Anita,Net Banking,Urgent
+1331.0,2026-04-15,Alice,Monitor,Electronics,6.0,12000.0,0.15,West,Vikram,Card,Nan
+1332.0,2026-05-23,Henry,Pen,Stationery,1000.0,20.0,0.15,North,Vikram,Cash,Duplicate?
+1333.0,2026-05-07,Olivia,Keyboard,Electronics,5.0,1200.0,0.1,East,Vikram,Upi,Missing Info
+1334.0,2026-02-12,Sophia,Pen,Stationery,8.0,,0.1,North,Neha,Card,Missing Info
+1335.0,2026-04-02,Sophia,Keyboard,Electronics,2.0,1200.0,0.1,South,Raj,Cash,Missing Info
+1336.0,2026-01-20,Nan,Pen,Stationery,2.0,20.0,0.0,West,Vikram,Card,Returned
+1337.0,2026-01-12,Olivia,Notebook,Stationery,3.0,50.0,0.0,North,Anita,Cash,Missing Info
+1338.0,2026-01-23,Frank,Pen,Stationery,3.0,20.0,0.2,East,Neha,Net Banking,Missing Info
+1339.0,2026-05-02,Noah,Keyboard,Electronics,7.0,1200.0,0.05,North,Neha,Card,Missing Info
+1340.0,2026-03-18,Eva,Chair,Furniture,5.0,3500.0,0.15,East,Raj,Card,Nan
+1341.0,2026-06-19,Frank,Printer,Electronics,6.0,8500.0,0.05,East,Raj,Net Banking,Duplicate?
+1342.0,2026-05-01,Alice,Pen,Stationery,10.0,20.0,0.15,,Raj,Card,Urgent
+1343.0,2026-01-07,Eva,Lamp,Furniture,4.0,1500.0,0.05,West,Neha,Cash,Urgent
+1344.0,2026-03-17,Mia,Chair,Furniture,7.0,3500.0,0.15,West,Raj,Card,Missing Info
+1345.0,2026-05-28,Charlie,Mouse,Electronics,8.0,750.0,0.05,South,Vikram,Net Banking,Urgent
+1346.0,2026-03-17,Mia,Desk,Furniture,8.0,7000.0,0.15,West,Neha,Net Banking,Returned
+1347.0,2026-03-02,Bob,Pen,Stationery,3.0,20.0,0.0,South,Vikram,Upi,Nan
+1348.0,2026-05-23,Eva,Mouse,Electronics,1.0,750.0,0.0,North,Raj,Card,Urgent
+1349.0,2026-06-11,Grace,Table,Furniture,9.0,15000.0,0.0,West,Raj,Cash,Missing Info
+1350.0,2026-03-29,Frank,Desk,Furniture,4.0,7000.0,0.15,East,Neha,Cash,Nan
+1351.0,2026-05-13,Charlie,Chair,Furniture,1.0,3500.0,0.2,East,Vikram,Upi,Nan
+1352.0,2026-03-13,Eva,Lamp,Furniture,10.0,1500.0,0.15,North,Vikram,Net Banking,Urgent
+1353.0,2026-05-14,Jack,Desk,Furniture,3.0,7000.0,0.1,North,Vikram,Upi,Duplicate?
+1354.0,2026-04-01,Nan,Desk,Furniture,4.0,7000.0,0.2,East,Anita,Net Banking,Duplicate?
+1355.0,2026-03-05,Grace,Chair,Furniture,7.0,3500.0,0.1,West,Neha,Net Banking,Missing Info
+1356.0,2026-06-26,Sophia,Lamp,Furniture,3.0,1500.0,0.05,South,Vikram,Card,Duplicate?
+1357.0,2026-04-15,Liam,Desk,Furniture,5.0,7000.0,0.2,East,Anita,Cash,Missing Info
+1358.0,2026-01-01,Liam,Printer,Electronics,10.0,8500.0,0.05,West,Neha,Cash,Returned
+1359.0,2026-01-23,Noah,Laptop,Electronics,8.0,55000.0,0.1,North,Raj,Cash,Missing Info
+1360.0,2026-05-09,David,Printer,Electronics,4.0,8500.0,0.2,West,Raj,Upi,Missing Info
+,2026-02-16,Kim,Lamp,Furniture,3.0,1500.0,0.05,South,Raj,Upi,Missing Info
+1362.0,2026-01-26,Noah,Mouse,Electronics,1.0,750.0,0.15,East,Neha,Card,Missing Info
+1363.0,2026-01-08,Henry,Notebook,Stationery,2.0,50.0,0.0,South,Anita,Cash,Duplicate?
+1364.0,2026-04-19,Olivia,Notebook,Stationery,5.0,50.0,0.1,East,Anita,Upi,Nan
+1365.0,2026-02-11,Charlie,Keyboard,Electronics,9.0,1200.0,0.1,West,Vikram,Upi,Urgent
+1366.0,2026-04-28,Kim,Laptop,Electronics,10.0,55000.0,0.15,North,Neha,Card,Returned
+1367.0,2026-04-07,Liam,Laptop,Electronics,2.0,55000.0,0.1,South,Vikram,Cash,Urgent
+1368.0,2026-05-07,Bob,Monitor,Electronics,1.0,12000.0,0.15,South,Anita,Card,Urgent
+1369.0,2026-03-08,Henry,Pen,Stationery,1.0,20.0,1.2,West,Raj,Upi,Missing Info
+1370.0,2026-04-15,Olivia,Monitor,Electronics,1.0,,0.05,North,Anita,Net Banking,Nan
+1371.0,2026-03-05,Kim,Table,Furniture,7.0,15000.0,0.0,North,Anita,Card,Duplicate?
+1372.0,2026-06-08,David,Laptop,Electronics,1.0,55000.0,0.15,West,Raj,Card,Returned
+1373.0,2026-04-08,Noah,Laptop,Electronics,8.0,55000.0,0.0,South,Raj,Card,Duplicate?
+1374.0,2026-02-19,Eva,Notebook,Stationery,8.0,50.0,0.2,East,Anita,Cash,Missing Info
+1375.0,2026-03-21,Jack,Pen,Stationery,3.0,20.0,0.05,South,Vikram,Cash,Missing Info
+1376.0,2026-06-27,Olivia,Desk,Furniture,10.0,7000.0,0.05,South,Neha,Cash,Urgent
+1377.0,2026-05-04,Kim,Laptop,Electronics,-3.0,,0.0,East,Raj,Cash,Urgent
+1378.0,2026-03-14,Ivy,Keyboard,Electronics,4.0,,0.05,North,Anita,Upi,Missing Info
+1379.0,2026-03-03,Liam,Notebook,Stationery,7.0,50.0,0.05,East,Anita,Card,Duplicate?
+1380.0,2026-05-31,Jack,Printer,Electronics,3.0,8500.0,0.15,South,Vikram,Net Banking,Duplicate?
+1381.0,2026-04-29,Liam,Table,Furniture,5.0,15000.0,0.05,South,Neha,Cash,Returned
+1382.0,2026-03-07,Eva,Monitor,Electronics,10.0,12000.0,0.1,West,Neha,Cash,Returned
+1383.0,2026-06-15,Jack,Printer,Electronics,4.0,8500.0,0.1,East,Anita,Upi,Nan
+1384.0,2026-03-18,Liam,Notebook,Stationery,1.0,50.0,0.05,South,Neha,Net Banking,Returned
+1385.0,2026-01-22,Grace,Table,Furniture,8.0,15000.0,0.0,East,Neha,Net Banking,Missing Info
+1386.0,2026-06-26,Kim,Keyboard,Electronics,3.0,1200.0,0.2,South,Raj,Net Banking,Urgent
+1387.0,2026-05-02,Olivia,Pen,Stationery,9.0,,0.05,East,Vikram,Card,Missing Info
+1388.0,2026-01-15,Alice,Keyboard,Electronics,2.0,1200.0,0.05,West,Neha,Cash,Duplicate?
+1389.0,2026-05-28,Grace,Laptop,Electronics,3.0,55000.0,0.2,North,Vikram,Net Banking,Returned
+1390.0,2026-06-29,Jack,Chair,Furniture,4.0,3500.0,0.2,North,Anita,Upi,Duplicate?
+1391.0,2026-03-16,Charlie,Table,Furniture,7.0,15000.0,0.1,South,Neha,Card,Nan
+,2026-06-13,Olivia,Chair,Furniture,-1.0,3500.0,0.15,South,Neha,Cash,Missing Info
+1393.0,2026-03-13,Frank,Mouse,Electronics,9.0,,0.1,South,Anita,Net Banking,Nan
+1394.0,2026-06-12,David,Laptop,Electronics,1.0,55000.0,1.2,North,Vikram,Cash,Nan
+1395.0,2026-02-26,David,Keyboard,Electronics,1.0,1200.0,0.05,West,Anita,Card,Returned
+1396.0,2026-03-24,Mia,Monitor,Electronics,2.0,12000.0,0.15,North,Anita,Upi,Nan
+1397.0,2026-06-03,Mia,Desk,Furniture,3.0,7000.0,1.2,West,Anita,Card,Urgent
+1398.0,2026-01-06,David,Notebook,Stationery,2.0,50.0,0.0,West,Vikram,Cash,Returned
+1399.0,2026-03-23,Bob,Printer,Electronics,1.0,8500.0,0.05,South,Neha,Upi,Urgent
+1400.0,2026-04-24,Charlie,Pen,Stationery,3.0,20.0,0.05,West,Anita,Cash,Missing Info
+1401.0,2026-02-15,Jack,Printer,Electronics,8.0,8500.0,0.2,South,Neha,Card,Missing Info
+1402.0,2026-04-20,Jack,Printer,Electronics,7.0,8500.0,0.05,,Vikram,Net Banking,Missing Info
+1403.0,2026-04-17,Liam,Mouse,Electronics,7.0,750.0,0.15,East,Neha,Upi,Nan
+1404.0,2026-06-16,Noah,Desk,Furniture,1.0,7000.0,0.1,,Raj,Net Banking,Missing Info
+1405.0,2026-06-30,Charlie,Chair,Furniture,5.0,3500.0,0.15,North,Vikram,Cash,Returned
+1406.0,2026-02-23,Mia,Table,Furniture,1.0,15000.0,0.15,South,Anita,Card,Missing Info
+1407.0,2026-05-26,Frank,Monitor,Electronics,5.0,12000.0,0.05,North,Vikram,Card,Duplicate?
+,2026-03-02,David,Pen,Stationery,10.0,20.0,0.2,West,Vikram,Net Banking,Returned
+1409.0,2026-04-05,Kim,Pen,Stationery,7.0,20.0,0.15,South,Raj,Upi,Urgent
+1410.0,2026-04-05,Nan,Pen,Stationery,-3.0,20.0,0.1,West,Raj,Upi,Missing Info
+1411.0,2026-05-02,David,Keyboard,Electronics,9.0,,0.15,West,Neha,Card,Missing Info
+1412.0,2026-06-19,Henry,Mouse,Electronics,2.0,750.0,0.1,West,Raj,Cash,Duplicate?
+1413.0,2026-06-12,Charlie,Notebook,Stationery,10.0,50.0,0.2,South,Raj,Upi,Nan
+1414.0,2026-01-29,Grace,Desk,Furniture,,7000.0,0.15,East,Anita,Cash,Nan
+1415.0,,Kim,Table,Furniture,8.0,15000.0,0.0,North,Neha,Cash,Missing Info
+1416.0,2026-03-16,Mia,Monitor,Electronics,4.0,12000.0,0.15,South,Neha,Upi,Missing Info
+1417.0,2026-06-23,Liam,Printer,Electronics,5.0,8500.0,0.2,East,Anita,Cash,Missing Info
+1418.0,2026-06-28,Eva,Pen,Stationery,1.0,20.0,0.15,South,Raj,Upi,Missing Info
+1419.0,2026-02-15,David,Keyboard,Electronics,7.0,1200.0,0.05,North,Neha,Upi,Missing Info
+1420.0,2026-05-04,Charlie,Monitor,Electronics,1.0,12000.0,0.2,West,Anita,Card,Returned
+1421.0,2026-01-17,Frank,Lamp,Furniture,9.0,1500.0,0.0,North,Anita,Card,Duplicate?
+1422.0,2026-04-25,David,Mouse,Electronics,9.0,750.0,0.2,North,Raj,Upi,Duplicate?
+1423.0,2026-04-24,Sophia,Desk,Furniture,10.0,7000.0,0.05,South,Anita,Upi,Returned
+1424.0,2026-02-02,Noah,Keyboard,Electronics,7.0,1200.0,0.05,South,Anita,Net Banking,Urgent
+1425.0,2026-03-22,Noah,Printer,Electronics,2.0,8500.0,0.1,South,Raj,Net Banking,Urgent
+1426.0,2026-04-07,David,Table,Furniture,2.0,15000.0,0.0,West,Neha,Net Banking,Duplicate?
+1427.0,2026-02-02,Eva,Printer,Electronics,1.0,8500.0,0.15,East,Vikram,Upi,Missing Info
+1428.0,2026-05-14,Henry,Chair,Furniture,6.0,3500.0,0.2,West,Raj,Net Banking,Duplicate?
+1429.0,2026-02-04,David,Laptop,Electronics,7.0,55000.0,0.2,West,Anita,Cash,Nan
+1430.0,2026-04-04,Liam,Desk,Furniture,2.0,7000.0,0.1,,Neha,Cash,Returned
+1431.0,2026-06-14,Bob,Laptop,Electronics,-4.0,55000.0,0.0,West,Raj,Net Banking,Missing Info
+1432.0,2026-02-20,Nan,Pen,Stationery,5.0,20.0,0.1,West,Vikram,Net Banking,Nan
+1433.0,2026-04-02,Grace,Chair,Furniture,6.0,3500.0,0.1,West,Anita,Upi,Missing Info
+1434.0,2026-05-09,Mia,Keyboard,Electronics,,1200.0,0.1,North,Vikram,Upi,Missing Info
+1435.0,2026-01-22,Henry,Printer,Electronics,2.0,8500.0,0.0,South,Anita,Cash,Nan
+1436.0,2026-02-03,Ivy,Notebook,Stationery,4.0,50.0,0.05,North,Raj,Upi,Nan
+1437.0,2026-03-10,Liam,Keyboard,Electronics,-3.0,1200.0,0.2,West,Vikram,Card,Nan
+1438.0,2026-06-21,Kim,Notebook,Stationery,9.0,50.0,0.0,North,Anita,Cash,Missing Info
+1439.0,2026-01-26,Jack,Keyboard,Electronics,1.0,1200.0,0.2,West,Raj,Net Banking,Nan
+1440.0,2026-05-04,Alice,Printer,Electronics,1.0,8500.0,0.15,North,Neha,Net Banking,Missing Info
+1441.0,2026-06-05,Frank,Laptop,Electronics,9.0,55000.0,0.1,North,Vikram,Card,Urgent
+1442.0,2026-03-13,Ivy,Monitor,Electronics,9.0,12000.0,0.2,East,Raj,Card,Returned
+1443.0,2026-02-26,Ivy,Notebook,Stationery,2.0,50.0,0.2,South,Anita,Net Banking,Urgent
+1444.0,2026-04-25,Noah,Keyboard,Electronics,8.0,1200.0,0.1,South,Anita,Card,Urgent
+1445.0,2026-01-19,Olivia,Lamp,Furniture,3.0,1500.0,0.0,North,Raj,Upi,Urgent
+1446.0,2026-06-10,Alice,Desk,Furniture,2.0,7000.0,0.1,East,Raj,Card,Nan
+1447.0,2026-01-27,David,Monitor,Electronics,1.0,12000.0,0.15,North,Raj,Cash,Nan
+1448.0,2026-03-14,Kim,Laptop,Electronics,10.0,55000.0,0.1,North,Neha,Upi,Returned
+1449.0,2026-01-20,Eva,Table,Furniture,8.0,15000.0,0.1,West,Neha,Net Banking,Missing Info
+1450.0,2026-06-27,Kim,Chair,Furniture,7.0,3500.0,0.0,South,Anita,Upi,Nan
+1451.0,2026-02-22,Alice,Mouse,Electronics,1.0,750.0,0.15,West,Anita,Card,Urgent
+1452.0,2026-01-31,Eva,Desk,Furniture,1.0,7000.0,0.0,South,Neha,Cash,Urgent
+1453.0,2026-05-01,Jack,Pen,Stationery,1.0,,0.05,West,Neha,Upi,Duplicate?
+1454.0,2026-05-09,Henry,Lamp,Furniture,7.0,1500.0,0.05,North,Neha,Net Banking,Returned
+1455.0,2026-06-17,Mia,Monitor,Electronics,5.0,12000.0,0.1,South,Vikram,Cash,Duplicate?
+1456.0,2026-02-21,Bob,Laptop,Electronics,10.0,55000.0,0.1,South,Neha,Upi,Urgent
+1457.0,2026-06-29,Kim,Keyboard,Electronics,1.0,1200.0,0.05,North,Anita,Cash,Urgent
+1458.0,2026-02-11,Kim,Notebook,Stationery,7.0,50.0,0.2,West,Raj,Cash,Returned
+1459.0,2026-05-21,Charlie,Printer,Electronics,3.0,8500.0,0.15,East,Neha,Cash,Nan
+1460.0,2026-05-26,Liam,Pen,Stationery,3.0,20.0,0.15,North,Raj,Cash,Duplicate?
+1461.0,2026-01-03,David,Mouse,Electronics,4.0,750.0,0.15,North,Neha,Net Banking,Urgent
+1462.0,2026-04-13,Kim,Table,Furniture,2.0,15000.0,0.1,West,Vikram,Net Banking,Missing Info
+1463.0,2026-02-24,Noah,Mouse,Electronics,5.0,750.0,0.1,West,Vikram,Cash,Urgent
+1464.0,2026-03-31,Sophia,Chair,Furniture,6.0,3500.0,0.05,South,Vikram,Card,Urgent
+1465.0,2026-04-28,Sophia,Chair,Furniture,,3500.0,0.05,North,Anita,Net Banking,Duplicate?
+1466.0,2026-02-12,Grace,Notebook,Stationery,1.0,50.0,0.0,West,Vikram,Upi,Duplicate?
+,2026-04-20,Kim,Keyboard,Electronics,9.0,1200.0,0.15,North,Raj,Card,Nan
+1468.0,2026-06-07,David,Mouse,Electronics,8.0,750.0,0.15,West,Vikram,Net Banking,Missing Info
+1469.0,2026-06-15,Mia,Printer,Electronics,5.0,8500.0,1.2,West,Raj,Cash,Returned
+1470.0,2026-05-13,Kim,Monitor,Electronics,9.0,12000.0,0.2,West,Anita,Net Banking,Returned
+1471.0,2026-05-13,Henry,Pen,Stationery,10.0,20.0,0.1,,Anita,Card,Duplicate?
+1472.0,2026-05-20,Charlie,Table,Furniture,6.0,15000.0,0.15,East,Anita,Card,Duplicate?
+1473.0,2026-01-27,David,Mouse,Electronics,2.0,750.0,0.0,North,Neha,Net Banking,Returned
+1474.0,2026-06-12,Frank,Notebook,Stationery,10.0,50.0,0.2,East,Anita,Card,Duplicate?
+1475.0,2026-01-06,Eva,Laptop,Electronics,6.0,55000.0,0.05,East,Neha,Net Banking,Duplicate?
+1476.0,2026-04-13,Ivy,Printer,Electronics,7.0,8500.0,0.15,East,Raj,Net Banking,Missing Info
+1477.0,2026-02-21,Liam,Laptop,Electronics,9.0,55000.0,0.05,South,Neha,Cash,Returned
+1478.0,2026-04-03,Nan,Laptop,Electronics,6.0,55000.0,0.1,North,Raj,Net Banking,Missing Info
+1479.0,2026-03-23,Grace,Printer,Electronics,7.0,8500.0,0.0,North,Vikram,Cash,Missing Info
+1480.0,2026-01-10,Bob,Chair,Furniture,5.0,3500.0,0.2,West,Raj,Upi,Duplicate?
+1481.0,2026-01-27,Alice,Chair,Furniture,4.0,3500.0,0.0,East,Raj,Card,Nan
+1482.0,2026-03-19,Mia,Table,Furniture,2.0,15000.0,0.15,South,Neha,Upi,Returned
+1483.0,2026-05-04,Ivy,Monitor,Electronics,4.0,12000.0,0.15,North,Vikram,Upi,Missing Info
+,2026-06-17,David,Table,Furniture,10.0,15000.0,0.1,North,Raj,Card,Urgent
+1485.0,2026-01-05,Frank,Desk,Furniture,5.0,7000.0,0.15,East,Raj,Net Banking,Missing Info
+1486.0,2026-02-19,Mia,Lamp,Furniture,7.0,1500.0,0.0,North,Neha,Net Banking,Missing Info
+1487.0,2026-01-26,Ivy,Pen,Stationery,1000.0,20.0,0.2,South,Raj,Cash,Urgent
+1488.0,2026-03-27,Eva,Laptop,Electronics,3.0,55000.0,0.1,West,Neha,Card,Nan
+1489.0,2026-01-05,Jack,Keyboard,Electronics,2.0,1200.0,0.2,East,Vikram,Upi,Returned
+1490.0,2026-05-13,Sophia,Laptop,Electronics,3.0,55000.0,0.05,West,Raj,Cash,Missing Info
+1491.0,2026-06-13,Ivy,Table,Furniture,9.0,15000.0,0.1,East,Raj,Net Banking,Missing Info
+1492.0,2026-05-26,Liam,Pen,Stationery,3.0,20.0,0.1,,Raj,Cash,Returned
+1493.0,2026-06-01,Sophia,Laptop,Electronics,1.0,55000.0,0.2,East,Anita,Net Banking,Duplicate?
+1494.0,2026-01-21,Bob,Pen,Stationery,7.0,20.0,0.1,East,Anita,Cash,Returned
+1495.0,2026-02-04,Grace,Pen,Stationery,8.0,20.0,0.15,East,Neha,Net Banking,Missing Info
+1496.0,2026-04-16,Alice,Notebook,Stationery,5.0,50.0,0.1,South,Raj,Net Banking,Duplicate?
+1497.0,2026-04-28,Charlie,Desk,Furniture,10.0,7000.0,0.2,North,Anita,Net Banking,Urgent
+1498.0,2026-02-27,Eva,Laptop,Electronics,8.0,55000.0,0.2,West,Neha,Net Banking,Nan
+1499.0,2026-02-01,Sophia,Lamp,Furniture,5.0,1500.0,0.0,South,Anita,Net Banking,Missing Info
+1500.0,2026-03-16,David,Chair,Furniture,7.0,3500.0,0.15,East,Neha,Card,Returned
+1501.0,2026-02-05,Olivia,Lamp,Furniture,4.0,1500.0,0.1,West,Anita,Upi,Returned
+1502.0,,Mia,Lamp,Furniture,9.0,1500.0,0.05,South,Raj,Net Banking,Missing Info
+1503.0,2026-03-24,Henry,Chair,Furniture,7.0,,0.0,North,Vikram,Card,Missing Info
+1504.0,2026-04-07,Grace,Monitor,Electronics,4.0,12000.0,0.0,South,Anita,Card,Returned
+1505.0,2026-04-15,Charlie,Pen,Stationery,9.0,20.0,0.2,North,Neha,Card,Duplicate?
+1506.0,2026-01-21,Jack,Lamp,Furniture,6.0,1500.0,0.1,East,Anita,Upi,Missing Info
+1507.0,2026-08-06,Sophia,Laptop,Electronics,6.0,55000.0,0.1,North,Raj,Card,Returned
+1508.0,2026-01-19,Charlie,Laptop,Electronics,2.0,55000.0,0.05,South,Neha,Card,Duplicate?
+1509.0,,Eva,Table,Furniture,2.0,15000.0,0.0,North,Raj,Card,Urgent
+1510.0,2026-01-15,Olivia,Pen,Stationery,4.0,20.0,0.0,West,Vikram,Cash,Missing Info
+1511.0,2026-03-19,Jack,Desk,Furniture,9.0,7000.0,0.1,South,Anita,Card,Returned
+1512.0,2026-02-06,Olivia,Table,Furniture,1.0,15000.0,0.05,West,Raj,Cash,Urgent
+1513.0,2026-04-08,Noah,Desk,Furniture,1.0,7000.0,0.05,West,Raj,Card,Duplicate?
+1514.0,2026-04-10,Jack,Notebook,Stationery,10.0,50.0,0.05,East,Anita,Upi,Returned
+1515.0,2026-05-27,Ivy,Notebook,Stationery,1.0,50.0,1.2,North,Vikram,Net Banking,Duplicate?
+1516.0,2026-02-25,Charlie,Mouse,Electronics,8.0,750.0,0.05,North,Raj,Cash,Duplicate?
+1517.0,2026-04-23,Bob,Printer,Electronics,-3.0,8500.0,0.05,West,Raj,Cash,Urgent
+1518.0,2026-03-25,Noah,Laptop,Electronics,6.0,55000.0,0.1,North,Anita,Card,Nan
+1519.0,2026-06-05,Kim,Notebook,Stationery,6.0,50.0,0.0,South,Neha,Card,Duplicate?
+1520.0,2026-01-14,Olivia,Monitor,Electronics,6.0,12000.0,0.0,West,Vikram,Card,Returned
+1521.0,2026-06-17,Henry,Keyboard,Electronics,9.0,1200.0,0.1,West,Anita,Net Banking,Urgent
+1522.0,2026-02-16,Alice,Table,Furniture,2.0,15000.0,0.05,West,Vikram,Cash,Missing Info
+1523.0,2026-06-28,Jack,Notebook,Stationery,10.0,50.0,0.15,West,Neha,Cash,Urgent
+1524.0,2026-05-31,Charlie,Pen,Stationery,8.0,20.0,0.0,North,Neha,Upi,Returned
+1525.0,2026-04-09,Frank,Monitor,Electronics,7.0,12000.0,0.0,South,Vikram,Upi,Duplicate?
+1526.0,2026-01-28,Ivy,Keyboard,Electronics,1.0,1200.0,0.05,South,Neha,Net Banking,Duplicate?
+1527.0,2026-02-02,Jack,Mouse,Electronics,8.0,750.0,0.0,South,Vikram,Cash,Duplicate?
+1528.0,2026-03-27,Charlie,Chair,Furniture,2.0,3500.0,0.0,South,Neha,Cash,Urgent
+1529.0,2026-03-09,Sophia,Monitor,Electronics,2.0,,0.0,South,Vikram,Net Banking,Duplicate?
+1530.0,2026-03-02,Sophia,Monitor,Electronics,5.0,12000.0,0.1,East,Neha,Upi,Urgent
+1531.0,2026-06-19,Frank,Chair,Furniture,3.0,3500.0,0.05,South,Neha,Card,Duplicate?
+1532.0,2026-03-24,Kim,Printer,Electronics,1.0,8500.0,0.15,South,Raj,Upi,Urgent
+1533.0,2026-06-04,Alice,Desk,Furniture,9.0,7000.0,0.2,East,Vikram,Upi,Missing Info
+1534.0,2026-02-25,Nan,Lamp,Furniture,2.0,1500.0,0.05,West,Anita,Upi,Nan
+1535.0,,Alice,Keyboard,Electronics,2.0,1200.0,0.1,East,Anita,Card,Returned
+1536.0,2026-06-17,Mia,Lamp,Furniture,5.0,1500.0,0.15,North,Raj,Net Banking,Urgent
+1537.0,2026-04-25,David,Mouse,Electronics,2.0,750.0,0.15,South,Neha,Upi,Missing Info
+1538.0,2026-03-21,Eva,Laptop,Electronics,5.0,55000.0,0.05,North,Neha,Card,Missing Info
+1539.0,2026-02-02,Frank,Mouse,Electronics,1.0,750.0,0.05,North,Vikram,Upi,Duplicate?
+1540.0,2026-03-24,Liam,Pen,Stationery,4.0,20.0,0.05,South,Neha,Card,Returned
+1541.0,2026-04-17,Sophia,Monitor,Electronics,4.0,12000.0,0.05,South,Raj,Cash,Returned
+1542.0,2026-03-14,Noah,Chair,Furniture,5.0,3500.0,0.05,North,Neha,Upi,Duplicate?
+1543.0,2026-06-01,Sophia,Monitor,Electronics,2.0,12000.0,0.0,West,Neha,Upi,Returned
+1544.0,2026-05-09,Henry,Table,Furniture,6.0,15000.0,0.05,South,Neha,Net Banking,Returned
+1545.0,2026-06-25,Noah,Table,Furniture,6.0,15000.0,0.15,North,Vikram,Cash,Nan
+1546.0,2026-05-31,David,Laptop,Electronics,10.0,55000.0,0.1,North,Neha,Net Banking,Missing Info
+1547.0,2026-02-14,David,Keyboard,Electronics,3.0,1200.0,0.0,East,Anita,Card,Returned
+1548.0,2026-06-22,Kim,Desk,Furniture,-4.0,7000.0,0.0,South,Raj,Cash,Missing Info
+1549.0,2026-01-12,Grace,Laptop,Electronics,5.0,55000.0,0.2,North,Raj,Cash,Returned
+1550.0,2026-06-01,Alice,Desk,Furniture,8.0,7000.0,0.05,East,Vikram,Cash,Returned
+1551.0,2026-02-05,Noah,Keyboard,Electronics,5.0,1200.0,0.2,South,Neha,Cash,Duplicate?
+1552.0,2026-05-26,Noah,Monitor,Electronics,6.0,12000.0,0.05,North,Anita,Net Banking,Urgent
+1553.0,2026-04-30,Liam,Desk,Furniture,1000.0,7000.0,0.0,South,Anita,Card,Missing Info
+1554.0,2026-06-07,Noah,Desk,Furniture,10.0,7000.0,0.2,East,Neha,Card,Urgent
+1555.0,2026-05-12,Jack,Monitor,Electronics,10.0,12000.0,0.1,East,Anita,Net Banking,Nan
+1556.0,2026-06-18,Frank,Monitor,Electronics,7.0,12000.0,0.15,West,Neha,Net Banking,Missing Info
+1557.0,2026-06-30,David,Chair,Furniture,6.0,3500.0,0.0,North,Anita,Cash,Returned
+1558.0,2026-04-03,Alice,Pen,Stationery,4.0,20.0,0.05,West,Neha,Card,Returned
+1559.0,2026-04-18,Mia,Mouse,Electronics,6.0,750.0,0.1,,Neha,Net Banking,Nan
+1560.0,2026-03-19,David,Desk,Furniture,8.0,7000.0,0.15,North,Vikram,Upi,Urgent
+1561.0,2026-05-12,Olivia,Table,Furniture,8.0,15000.0,0.05,East,Vikram,Net Banking,Nan
+1562.0,2026-04-25,Bob,Chair,Furniture,4.0,3500.0,0.1,South,Neha,Card,Nan
+1563.0,2026-03-25,Eva,Mouse,Electronics,7.0,750.0,0.15,East,Raj,Net Banking,Nan
+1564.0,2026-02-19,Jack,Laptop,Electronics,6.0,55000.0,0.05,West,Vikram,Upi,Nan
+,2026-04-15,Noah,Pen,Stationery,6.0,20.0,0.2,East,Neha,Card,Returned
+1566.0,2026-03-29,Olivia,Lamp,Furniture,3.0,1500.0,0.15,South,Vikram,Upi,Returned
+1567.0,2026-03-22,Olivia,Desk,Furniture,10.0,7000.0,0.15,South,Raj,Card,Missing Info
+1568.0,2026-02-25,David,Chair,Furniture,9.0,3500.0,0.1,East,Neha,Cash,Missing Info
+1569.0,2026-05-07,Jack,Keyboard,Electronics,7.0,1200.0,0.0,West,Raj,Cash,Urgent
+1570.0,2026-06-06,Charlie,Desk,Furniture,10.0,7000.0,0.2,South,Anita,Net Banking,Returned
+1571.0,2026-03-03,Grace,Monitor,Electronics,10.0,12000.0,0.15,East,Anita,Cash,Missing Info
+1572.0,2026-01-18,Noah,Mouse,Electronics,7.0,750.0,0.2,North,Neha,Card,Returned
+1573.0,2026-04-13,Olivia,Printer,Electronics,10.0,8500.0,0.05,North,Raj,Net Banking,Missing Info
+1574.0,2026-03-04,Kim,Printer,Electronics,10.0,8500.0,0.1,East,Anita,Upi,Missing Info
+1575.0,2026-04-23,Eva,Printer,Electronics,7.0,8500.0,0.0,West,Anita,Upi,Urgent
+1576.0,2026-05-31,Kim,Pen,Stationery,3.0,20.0,0.0,South,Raj,Cash,Returned
+1577.0,2026-05-08,Alice,Lamp,Furniture,4.0,1500.0,0.2,North,Raj,Net Banking,Duplicate?
+1578.0,2026-05-14,Ivy,Monitor,Electronics,4.0,12000.0,0.0,North,Anita,Upi,Nan
+1579.0,2026-02-23,Sophia,Desk,Furniture,2.0,7000.0,0.05,North,Raj,Net Banking,Urgent
+1580.0,2026-05-31,Olivia,Printer,Electronics,8.0,8500.0,0.1,East,Vikram,Net Banking,Nan
+1581.0,2026-02-16,Kim,Keyboard,Electronics,2.0,1200.0,0.2,North,Anita,Upi,Duplicate?
+1582.0,2026-03-20,Sophia,Notebook,Stationery,3.0,50.0,0.05,West,Neha,Upi,Urgent
+1583.0,2026-03-09,Jack,Desk,Furniture,8.0,,0.15,South,Vikram,Card,Urgent
+1584.0,2026-02-23,Ivy,Chair,Furniture,6.0,3500.0,0.1,East,Neha,Card,Missing Info
+1585.0,2026-06-26,Sophia,Laptop,Electronics,2.0,55000.0,0.15,East,Neha,Cash,Urgent
+1586.0,2026-05-31,Grace,Lamp,Furniture,5.0,1500.0,0.1,West,Anita,Cash,Returned
+1587.0,2026-04-30,Liam,Printer,Electronics,10.0,8500.0,0.15,North,Vikram,Card,Duplicate?
+1588.0,2026-04-22,Kim,Pen,Stationery,2.0,20.0,0.2,West,Anita,Card,Missing Info
+1589.0,2026-03-12,Eva,Desk,Furniture,8.0,7000.0,0.2,,Anita,Upi,Missing Info
+1590.0,2026-02-08,Henry,Pen,Stationery,4.0,20.0,0.05,East,Raj,Card,Urgent
+1591.0,2026-05-19,Charlie,Monitor,Electronics,4.0,12000.0,0.1,West,Neha,Card,Missing Info
+1592.0,2026-02-23,Olivia,Notebook,Stationery,2.0,50.0,0.05,East,Vikram,Net Banking,Urgent
+1593.0,2026-02-23,Liam,Laptop,Electronics,1.0,55000.0,0.1,East,Raj,Net Banking,Missing Info
+1594.0,2026-01-05,Ivy,Monitor,Electronics,3.0,12000.0,0.0,East,Neha,Cash,Missing Info
+1595.0,2026-02-14,Eva,Mouse,Electronics,3.0,750.0,0.2,East,Neha,Card,Urgent
+1596.0,,Frank,Mouse,Electronics,7.0,750.0,0.2,North,Neha,Upi,Urgent
+1597.0,2026-03-24,Liam,Table,Furniture,10.0,15000.0,0.0,East,Raj,Cash,Urgent
+1598.0,2026-03-06,Jack,Lamp,Furniture,9.0,1500.0,0.05,North,Neha,Card,Urgent
+1599.0,2026-02-16,Henry,Table,Furniture,6.0,15000.0,0.15,North,Vikram,Upi,Urgent
+1600.0,2026-03-07,Sophia,Desk,Furniture,9.0,,0.2,West,Raj,Upi,Urgent
+1601.0,2026-03-30,Noah,Lamp,Furniture,3.0,1500.0,0.05,East,Anita,Card,Duplicate?
+1602.0,2026-04-03,Frank,Pen,Stationery,10.0,20.0,0.15,West,Neha,Net Banking,Missing Info
+1603.0,2026-03-24,Jack,Printer,Electronics,4.0,8500.0,0.05,South,Anita,Net Banking,Missing Info
+1604.0,2026-06-01,Liam,Chair,Furniture,2.0,3500.0,0.05,North,Raj,Net Banking,Urgent
+1605.0,2026-06-19,David,Desk,Furniture,5.0,7000.0,0.15,West,Anita,Card,Nan
+1606.0,2026-06-04,Liam,Chair,Furniture,7.0,3500.0,0.1,East,Raj,Card,Nan
+1607.0,2026-05-05,Sophia,Table,Furniture,9.0,15000.0,0.0,North,Raj,Cash,Returned
+1608.0,2026-05-29,Noah,Pen,Stationery,8.0,20.0,0.05,South,Vikram,Card,Returned
+1609.0,2026-04-16,Olivia,Desk,Furniture,6.0,7000.0,0.1,East,Vikram,Cash,Missing Info
+1610.0,2026-01-23,Henry,Mouse,Electronics,7.0,750.0,0.15,East,Anita,Upi,Nan
+1611.0,2026-01-29,Jack,Lamp,Furniture,9.0,1500.0,0.15,East,Neha,Cash,Missing Info
+1612.0,2026-01-27,Jack,Monitor,Electronics,8.0,12000.0,0.05,South,Neha,Cash,Urgent
+1613.0,2026-01-04,Alice,Lamp,Furniture,9.0,1500.0,0.2,East,Vikram,Upi,Missing Info
+1614.0,2026-04-05,Henry,Keyboard,Electronics,6.0,1200.0,0.2,North,Anita,Upi,Duplicate?
+1615.0,2026-02-27,Bob,Mouse,Electronics,3.0,750.0,0.05,East,Raj,Net Banking,Missing Info
+1616.0,2026-06-30,Eva,Lamp,Furniture,5.0,1500.0,0.2,North,Raj,Upi,Duplicate?
+1617.0,2026-01-31,Charlie,Monitor,Electronics,4.0,12000.0,0.15,North,Neha,Net Banking,Missing Info
+1618.0,2026-06-28,Kim,Chair,Furniture,5.0,3500.0,0.0,East,Raj,Card,Returned
+1619.0,2026-01-25,Nan,Notebook,Stationery,10.0,50.0,0.2,South,Anita,Net Banking,Urgent
+1620.0,2026-05-10,Olivia,Mouse,Electronics,5.0,750.0,0.0,East,Neha,Net Banking,Nan
+1621.0,2026-06-21,Kim,Table,Furniture,4.0,15000.0,0.2,East,Neha,Cash,Returned
+1622.0,2026-03-24,Grace,Chair,Furniture,2.0,3500.0,0.15,North,Raj,Cash,Nan
+1623.0,2026-03-20,Frank,Laptop,Electronics,5.0,55000.0,0.15,South,Raj,Cash,Nan
+1624.0,2026-04-28,Henry,Monitor,Electronics,,12000.0,0.05,South,Vikram,Cash,Missing Info
+1625.0,2026-02-28,Mia,Pen,Stationery,5.0,20.0,0.05,East,Raj,Net Banking,Missing Info
+1626.0,2026-04-07,Grace,Pen,Stationery,7.0,20.0,0.0,West,Vikram,Cash,Returned
+1627.0,2026-06-24,Mia,Printer,Electronics,2.0,8500.0,0.15,North,Raj,Card,Urgent
+1628.0,2026-01-10,Frank,Chair,Furniture,10.0,3500.0,0.2,South,Raj,Card,Urgent
+1629.0,2026-03-29,Ivy,Pen,Stationery,1.0,20.0,0.05,North,Raj,Cash,Duplicate?
+1630.0,2026-05-16,Frank,Pen,Stationery,2.0,20.0,0.1,,Raj,Card,Missing Info
+1631.0,2026-05-26,Henry,Laptop,Electronics,8.0,55000.0,0.05,East,Neha,Net Banking,Urgent
+1632.0,2026-04-27,Liam,Chair,Furniture,5.0,3500.0,0.15,South,Anita,Upi,Urgent
+1633.0,2026-04-14,Noah,Table,Furniture,6.0,15000.0,0.05,East,Neha,Upi,Returned
+1634.0,2026-02-24,Sophia,Notebook,Stationery,7.0,50.0,0.2,North,Neha,Cash,Returned
+1635.0,2026-06-24,Eva,Keyboard,Electronics,7.0,1200.0,0.2,North,Raj,Card,Nan
+1636.0,2026-01-03,Bob,Desk,Furniture,4.0,7000.0,0.1,West,Anita,Upi,Returned
+1637.0,2026-01-26,Frank,Lamp,Furniture,10.0,1500.0,0.05,South,Raj,Card,Urgent
+1638.0,2026-04-08,Sophia,Desk,Furniture,8.0,7000.0,0.2,North,Raj,Cash,Urgent
+1639.0,2026-06-09,Mia,Pen,Stationery,4.0,20.0,0.2,West,Vikram,Upi,Urgent
+1640.0,2026-05-12,Alice,Monitor,Electronics,5.0,12000.0,0.15,North,Raj,Card,Returned
+1641.0,2026-04-08,Sophia,Chair,Furniture,6.0,3500.0,0.05,South,Vikram,Card,Missing Info
+1642.0,2026-06-21,Nan,Keyboard,Electronics,2.0,1200.0,0.05,North,Vikram,Card,Urgent
+1643.0,2026-05-30,Olivia,Notebook,Stationery,2.0,50.0,1.2,South,Raj,Net Banking,Returned
+1644.0,2026-06-10,Sophia,Keyboard,Electronics,8.0,1200.0,0.0,East,Anita,Card,Nan
+1645.0,2026-02-18,Kim,Notebook,Stationery,5.0,50.0,0.05,East,Anita,Card,Nan
+1646.0,2026-01-17,Bob,Table,Furniture,1.0,15000.0,0.2,East,Vikram,Net Banking,Returned
+1647.0,2026-05-03,Jack,Monitor,Electronics,4.0,12000.0,0.15,West,Neha,Net Banking,Nan
+1648.0,2026-02-05,Mia,Laptop,Electronics,7.0,55000.0,1.2,West,Vikram,Cash,Nan
+1649.0,2026-05-08,Jack,Monitor,Electronics,8.0,12000.0,0.0,East,Vikram,Cash,Urgent
+1650.0,2026-05-13,Grace,Keyboard,Electronics,6.0,1200.0,0.1,South,Neha,Card,Nan
+1651.0,2026-04-25,Henry,Desk,Furniture,8.0,7000.0,0.05,South,Anita,Cash,Missing Info
+1652.0,2026-05-25,Alice,Keyboard,Electronics,10.0,1200.0,0.1,South,Vikram,Cash,Returned
+1653.0,2026-01-16,Henry,Table,Furniture,9.0,15000.0,0.2,South,Raj,Upi,Nan
+1654.0,2026-02-19,Jack,Laptop,Electronics,5.0,55000.0,0.0,South,Neha,Cash,Duplicate?
+1655.0,2026-04-24,David,Notebook,Stationery,8.0,,0.0,East,Neha,Card,Missing Info
+1656.0,2026-06-15,Frank,Printer,Electronics,6.0,8500.0,0.05,South,Anita,Cash,Nan
+1657.0,2026-04-03,Kim,Chair,Furniture,9.0,3500.0,0.0,North,Vikram,Cash,Urgent
+1658.0,2026-01-15,Alice,Laptop,Electronics,1.0,55000.0,0.1,,Vikram,Net Banking,Nan
+1659.0,2026-06-21,Noah,Monitor,Electronics,,12000.0,0.1,West,Raj,Upi,Returned
+1660.0,2026-05-23,Mia,Desk,Furniture,4.0,7000.0,0.2,West,Raj,Card,Missing Info
+1661.0,2026-01-28,Grace,Pen,Stationery,4.0,20.0,0.2,South,Vikram,Card,Urgent
+1662.0,2026-02-16,Grace,Table,Furniture,7.0,15000.0,0.05,North,Raj,Card,Returned
+1663.0,2026-01-01,Mia,Desk,Furniture,4.0,7000.0,0.0,North,Vikram,Net Banking,Urgent
+1664.0,2026-01-31,Alice,Mouse,Electronics,2.0,750.0,0.0,South,Neha,Net Banking,Nan
+1665.0,2026-01-10,Olivia,Laptop,Electronics,2.0,55000.0,0.1,South,Neha,Card,Nan
+1666.0,2026-05-25,Noah,Laptop,Electronics,5.0,55000.0,0.1,East,Vikram,Net Banking,Urgent
+1667.0,2026-05-29,Olivia,Pen,Stationery,8.0,20.0,0.05,West,Anita,Card,Returned
+1668.0,2026-05-10,Eva,Keyboard,Electronics,10.0,1200.0,0.15,North,Raj,Upi,Duplicate?
+1669.0,2026-06-20,Henry,Desk,Furniture,6.0,7000.0,0.15,South,Neha,Cash,Urgent
+1670.0,2026-01-01,David,Printer,Electronics,4.0,8500.0,0.05,North,Raj,Card,Returned
+1671.0,2026-04-26,Nan,Notebook,Stationery,5.0,50.0,0.2,North,Vikram,Card,Returned
+1672.0,2026-06-29,Mia,Notebook,Stationery,10.0,50.0,0.15,East,Raj,Cash,Nan
+1673.0,2026-04-27,Kim,Printer,Electronics,9.0,8500.0,0.05,North,Neha,Card,Duplicate?
+1674.0,2026-02-16,Mia,Printer,Electronics,10.0,8500.0,0.0,North,Raj,Cash,Missing Info
+1675.0,2026-05-05,Mia,Chair,Furniture,1.0,3500.0,0.15,North,Anita,Cash,Duplicate?
+1676.0,,Liam,Desk,Furniture,9.0,7000.0,0.0,East,Anita,Cash,Nan
+1677.0,2026-01-07,Frank,Desk,Furniture,9.0,7000.0,0.2,East,Neha,Card,Returned
+1678.0,2026-01-16,Alice,Laptop,Electronics,5.0,55000.0,0.05,South,Neha,Card,Urgent
+1679.0,2026-06-20,Eva,Mouse,Electronics,10.0,750.0,0.1,North,Neha,Card,Urgent
+1680.0,2026-06-21,Liam,Keyboard,Electronics,8.0,1200.0,0.05,West,Neha,Card,Missing Info
+1681.0,2026-01-17,Eva,Printer,Electronics,8.0,8500.0,0.1,West,Anita,Net Banking,Returned
+1682.0,2026-01-24,Kim,Pen,Stationery,5.0,20.0,0.1,East,Anita,Upi,Duplicate?
+,2026-06-23,Ivy,Notebook,Stationery,3.0,50.0,0.2,South,Vikram,Cash,Urgent
+1684.0,2026-06-03,Kim,Monitor,Electronics,7.0,12000.0,0.2,West,Neha,Card,Nan
+1685.0,2026-02-18,Ivy,Notebook,Stationery,5.0,50.0,0.15,West,Anita,Cash,Nan
+1686.0,2026-04-03,Bob,Lamp,Furniture,5.0,1500.0,0.2,East,Anita,Cash,Urgent
+1687.0,2026-06-08,Ivy,Laptop,Electronics,9.0,55000.0,0.2,North,Vikram,Net Banking,Nan
+1688.0,2026-01-25,Noah,Keyboard,Electronics,,1200.0,0.2,South,Raj,Net Banking,Missing Info
+1689.0,2026-04-24,Nan,Printer,Electronics,4.0,8500.0,0.15,West,Vikram,Cash,Nan
+1690.0,2026-06-03,Mia,Desk,Furniture,7.0,7000.0,0.0,North,Raj,Net Banking,Duplicate?
+1691.0,2026-03-30,Alice,Mouse,Electronics,7.0,750.0,0.05,South,Neha,Upi,Nan
+1692.0,2026-02-28,Frank,Mouse,Electronics,9.0,750.0,0.05,North,Raj,Card,Duplicate?
+1693.0,2026-06-17,Frank,Keyboard,Electronics,-2.0,1200.0,0.0,North,Vikram,Cash,Urgent
+1694.0,2026-05-17,Henry,Printer,Electronics,9.0,8500.0,0.15,East,Vikram,Net Banking,Urgent
+1695.0,2026-04-27,David,Laptop,Electronics,2.0,55000.0,0.15,West,Vikram,Net Banking,Returned
+1696.0,2026-05-15,Frank,Monitor,Electronics,2.0,12000.0,0.05,West,Raj,Cash,Missing Info
+1697.0,2026-06-13,Olivia,Pen,Stationery,5.0,20.0,0.15,South,Neha,Card,Urgent
+1698.0,2026-02-07,David,Chair,Furniture,7.0,3500.0,0.15,East,Anita,Card,Nan
+1699.0,2026-02-07,Ivy,Desk,Furniture,1.0,7000.0,0.1,North,Neha,Net Banking,Duplicate?
+1700.0,2026-01-10,Charlie,Desk,Furniture,8.0,7000.0,0.2,North,Raj,Cash,Urgent
+1701.0,2026-04-18,Noah,Notebook,Stationery,5.0,50.0,0.15,South,Neha,Card,Nan
+1702.0,2026-06-21,Kim,Printer,Electronics,10.0,8500.0,0.2,East,Anita,Cash,Nan
+1703.0,2026-04-22,Kim,Chair,Furniture,1.0,3500.0,0.05,South,Anita,Card,Duplicate?
+1704.0,2026-05-10,Mia,Keyboard,Electronics,10.0,1200.0,0.15,West,Raj,Upi,Returned
+1705.0,2026-01-31,Sophia,Notebook,Stationery,4.0,50.0,0.05,North,Raj,Card,Urgent
+1706.0,2026-05-19,Charlie,Keyboard,Electronics,-2.0,,0.1,East,Raj,Card,Urgent
+1707.0,2026-03-21,Bob,Laptop,Electronics,4.0,55000.0,0.1,East,Neha,Upi,Urgent
+1708.0,2026-06-14,David,Chair,Furniture,6.0,3500.0,0.1,West,Anita,Upi,Returned
+1709.0,2026-02-23,Eva,Mouse,Electronics,3.0,750.0,0.1,West,Vikram,Cash,Missing Info
+1710.0,2026-06-17,Mia,Printer,Electronics,7.0,8500.0,0.1,West,Anita,Card,Urgent
+1711.0,2026-03-06,Sophia,Keyboard,Electronics,4.0,1200.0,0.0,East,Vikram,Upi,Nan
+1712.0,2026-01-27,Grace,Lamp,Furniture,5.0,1500.0,0.15,North,Vikram,Net Banking,Nan
+1713.0,2026-03-14,Noah,Chair,Furniture,8.0,3500.0,0.15,North,Vikram,Net Banking,Returned
+1714.0,2026-01-02,Bob,Laptop,Electronics,7.0,55000.0,1.2,East,Raj,Net Banking,Duplicate?
+1715.0,2026-02-24,Jack,Chair,Furniture,9.0,,0.15,West,Anita,Upi,Urgent
+1716.0,2026-06-18,Ivy,Keyboard,Electronics,6.0,1200.0,0.0,North,Raj,Cash,Nan
+1717.0,2026-03-11,David,Lamp,Furniture,8.0,1500.0,0.0,South,Vikram,Card,Duplicate?
+1718.0,2026-01-23,Frank,Lamp,Furniture,4.0,,0.15,West,Anita,Net Banking,Duplicate?
+1719.0,2026-06-28,Sophia,Desk,Furniture,4.0,7000.0,0.1,North,Neha,Card,Urgent
+1720.0,2026-01-25,David,Lamp,Furniture,6.0,1500.0,0.2,North,Vikram,Cash,Returned
+1721.0,2026-04-08,Ivy,Lamp,Furniture,6.0,,0.1,South,Raj,Upi,Nan
+1722.0,2026-01-25,Kim,Notebook,Stationery,2.0,50.0,0.0,East,Vikram,Card,Missing Info
+1723.0,2026-01-11,Noah,Keyboard,Electronics,1000.0,1200.0,0.1,South,Anita,Card,Returned
+1724.0,2026-02-13,David,Keyboard,Electronics,3.0,1200.0,0.2,South,Anita,Card,Missing Info
+1725.0,2026-02-24,Mia,Chair,Furniture,10.0,3500.0,0.15,North,Neha,Cash,Returned
+1726.0,2026-06-26,Frank,Monitor,Electronics,3.0,12000.0,0.15,North,Anita,Card,Nan
+1727.0,2026-04-16,Grace,Mouse,Electronics,6.0,750.0,0.05,West,Anita,Net Banking,Missing Info
+1728.0,2026-03-12,Ivy,Laptop,Electronics,8.0,55000.0,0.05,North,Vikram,Upi,Urgent
+1729.0,2026-04-26,Ivy,Table,Furniture,4.0,15000.0,0.2,North,Vikram,Upi,Nan
+1730.0,2026-03-11,Jack,Mouse,Electronics,4.0,750.0,0.2,South,Raj,Cash,Nan
+1731.0,2026-03-25,Noah,Mouse,Electronics,5.0,750.0,0.15,East,Neha,Cash,Urgent
+1732.0,2026-03-25,Liam,Monitor,Electronics,,12000.0,0.05,South,Raj,Card,Duplicate?
+1733.0,2026-04-23,Henry,Printer,Electronics,1.0,8500.0,0.05,North,Vikram,Cash,Nan
+1734.0,2026-05-02,Nan,Table,Furniture,4.0,15000.0,0.2,East,Neha,Cash,Nan
+1735.0,2026-01-25,Alice,Monitor,Electronics,1.0,12000.0,0.15,North,Anita,Upi,Returned
+1736.0,2026-06-25,Charlie,Keyboard,Electronics,6.0,1200.0,0.05,North,Anita,Upi,Duplicate?
+1737.0,2026-05-23,Kim,Lamp,Furniture,10.0,1500.0,0.1,North,Vikram,Net Banking,Duplicate?
+1738.0,2026-04-30,David,Lamp,Furniture,2.0,1500.0,0.0,South,Anita,Card,Duplicate?
+1739.0,2026-06-05,Charlie,Lamp,Furniture,2.0,1500.0,0.05,North,Neha,Card,Missing Info
+1740.0,2026-06-12,Kim,Desk,Furniture,,,0.0,North,Raj,Card,Urgent
+1741.0,2026-05-04,David,Laptop,Electronics,10.0,55000.0,0.2,East,Anita,Net Banking,Returned
+1742.0,2026-05-06,Charlie,Notebook,Stationery,1.0,50.0,1.2,East,Neha,Upi,Returned
+1743.0,2026-01-23,Ivy,Monitor,Electronics,7.0,12000.0,0.1,West,Raj,Net Banking,Nan
+1744.0,2026-04-15,Noah,Desk,Furniture,1.0,7000.0,0.05,North,Neha,Upi,Duplicate?
+1745.0,2026-02-01,Alice,Pen,Stationery,3.0,20.0,0.05,East,Raj,Cash,Missing Info
+1746.0,2026-06-08,Frank,Printer,Electronics,7.0,8500.0,0.2,East,Raj,Net Banking,Returned
+1747.0,2026-06-11,Liam,Laptop,Electronics,3.0,55000.0,0.1,North,Neha,Net Banking,Returned
+1748.0,2026-04-16,Jack,Laptop,Electronics,4.0,55000.0,0.1,West,Raj,Upi,Nan
+1749.0,2026-03-16,Bob,Monitor,Electronics,4.0,12000.0,0.0,South,Raj,Card,Duplicate?
+1750.0,2026-04-27,David,Notebook,Stationery,2.0,50.0,0.05,North,Raj,Net Banking,Returned
+1751.0,2026-04-10,Noah,Laptop,Electronics,1.0,55000.0,0.1,South,Raj,Cash,Missing Info
+1752.0,2026-03-27,Sophia,Mouse,Electronics,7.0,750.0,0.1,East,Raj,Upi,Nan
+1753.0,2026-05-19,Henry,Notebook,Stationery,3.0,50.0,0.2,South,Vikram,Upi,Missing Info
+1754.0,2026-01-20,Bob,Lamp,Furniture,9.0,1500.0,0.1,West,Raj,Card,Nan
+1755.0,2026-02-02,Alice,Laptop,Electronics,9.0,55000.0,0.0,North,Anita,Card,Urgent
+1756.0,2026-02-25,Kim,Keyboard,Electronics,7.0,1200.0,0.05,East,Raj,Card,Urgent
+1757.0,2026-03-19,Alice,Desk,Furniture,5.0,7000.0,0.15,East,Raj,Card,Nan
+1758.0,2026-06-20,Alice,Notebook,Stationery,10.0,50.0,0.15,South,Neha,Net Banking,Returned
+1759.0,2026-05-22,Olivia,Desk,Furniture,10.0,7000.0,0.0,South,Anita,Card,Urgent
+1760.0,2026-02-27,Eva,Laptop,Electronics,7.0,55000.0,0.15,North,Anita,Cash,Returned
+1761.0,2026-05-24,Henry,Notebook,Stationery,6.0,50.0,0.0,North,Neha,Card,Urgent
+1762.0,2026-06-27,Noah,Keyboard,Electronics,7.0,1200.0,0.2,West,Anita,Card,Duplicate?
+1763.0,2026-05-04,David,Monitor,Electronics,9.0,12000.0,0.1,East,Vikram,Card,Nan
+1764.0,2026-02-12,Henry,Notebook,Stationery,7.0,50.0,0.15,South,Vikram,Card,Nan
+1765.0,2026-01-17,Bob,Notebook,Stationery,2.0,50.0,0.2,West,Anita,Card,Returned
+1766.0,2026-02-26,Ivy,Printer,Electronics,7.0,8500.0,0.15,,Raj,Net Banking,Missing Info
+1767.0,2026-04-09,Frank,Printer,Electronics,1.0,8500.0,0.05,South,Vikram,Upi,Urgent
+1768.0,2026-02-21,Mia,Laptop,Electronics,4.0,55000.0,0.0,West,Vikram,Cash,Missing Info
+1769.0,2026-05-07,Liam,Pen,Stationery,9.0,20.0,0.1,East,Raj,Net Banking,Returned
+1770.0,2026-03-14,Henry,Chair,Furniture,8.0,3500.0,0.2,North,Raj,Net Banking,Duplicate?
+1771.0,2026-05-18,David,Chair,Furniture,3.0,3500.0,0.15,South,Anita,Card,Duplicate?
+1772.0,2026-02-15,Kim,Table,Furniture,1.0,15000.0,0.0,West,Neha,Cash,Missing Info
+1773.0,2026-05-13,Eva,Chair,Furniture,9.0,3500.0,0.05,,Vikram,Net Banking,Nan
+1774.0,2026-06-25,Eva,Keyboard,Electronics,2.0,1200.0,0.0,East,Vikram,Card,Urgent
+1775.0,2026-02-02,Bob,Monitor,Electronics,9.0,12000.0,0.05,North,Vikram,Upi,Missing Info
+1776.0,2026-06-10,Olivia,Pen,Stationery,8.0,20.0,0.15,South,Neha,Upi,Missing Info
+1777.0,2026-01-20,Charlie,Notebook,Stationery,9.0,50.0,0.15,South,Anita,Net Banking,Nan
+1778.0,2026-06-14,Alice,Monitor,Electronics,6.0,12000.0,0.15,West,Raj,Card,Urgent
+1779.0,2026-03-13,Frank,Printer,Electronics,3.0,8500.0,0.2,South,Vikram,Net Banking,Urgent
+1780.0,2026-02-19,David,Pen,Stationery,6.0,20.0,0.1,South,Anita,Cash,Returned
+1781.0,2026-05-16,Liam,Mouse,Electronics,9.0,750.0,0.15,North,Neha,Upi,Returned
+1782.0,2026-02-27,David,Mouse,Electronics,2.0,750.0,0.1,North,Vikram,Cash,Missing Info
+1783.0,2026-03-20,Jack,Mouse,Electronics,4.0,750.0,0.2,West,Raj,Card,Duplicate?
+1784.0,2026-03-10,Eva,Mouse,Electronics,1.0,750.0,0.2,South,Raj,Upi,Returned
+1785.0,2026-02-03,Liam,Lamp,Furniture,7.0,1500.0,0.15,South,Vikram,Upi,Returned
+1786.0,2026-05-19,Noah,Notebook,Stationery,5.0,50.0,0.05,North,Raj,Cash,Returned
+1787.0,2026-04-06,Henry,Mouse,Electronics,1000.0,750.0,0.05,South,Vikram,Upi,Returned
+1788.0,2026-05-14,Mia,Keyboard,Electronics,8.0,1200.0,0.15,West,Raj,Cash,Returned
+1789.0,2026-05-12,Frank,Mouse,Electronics,9.0,750.0,0.05,South,Raj,Upi,Duplicate?
+1790.0,2026-01-24,Charlie,Monitor,Electronics,9.0,12000.0,0.0,South,Neha,Net Banking,Returned
+1791.0,2026-03-08,Liam,Keyboard,Electronics,10.0,1200.0,0.15,South,Neha,Card,Duplicate?
+1792.0,2026-02-16,David,Monitor,Electronics,4.0,12000.0,0.05,East,Anita,Cash,Missing Info
+1793.0,2026-02-13,Noah,Pen,Stationery,5.0,20.0,0.05,South,Vikram,Upi,Missing Info
+1794.0,2026-02-01,Olivia,Chair,Furniture,,3500.0,0.2,North,Neha,Net Banking,Nan
+1795.0,2026-02-17,Olivia,Notebook,Stationery,8.0,50.0,0.1,South,Raj,Card,Urgent
+1796.0,2026-04-04,Bob,Printer,Electronics,9.0,8500.0,0.2,East,Vikram,Cash,Urgent
+1797.0,2026-06-13,Bob,Laptop,Electronics,-3.0,55000.0,0.0,East,Raj,Upi,Urgent
+1798.0,2026-02-23,Charlie,Notebook,Stationery,6.0,50.0,0.2,South,Neha,Net Banking,Nan
+1799.0,2026-02-23,Sophia,Laptop,Electronics,3.0,55000.0,0.15,South,Raj,Card,Nan
+1800.0,2026-04-08,Eva,Laptop,Electronics,8.0,55000.0,0.05,South,Anita,Net Banking,Missing Info
+1801.0,2026-03-28,Alice,Printer,Electronics,9.0,8500.0,0.2,South,Raj,Upi,Urgent
+1802.0,2026-02-08,Mia,Desk,Furniture,6.0,7000.0,0.05,East,Neha,Card,Nan
+1803.0,2026-02-28,David,Lamp,Furniture,6.0,1500.0,0.1,South,Neha,Card,Missing Info
+1804.0,2026-02-01,Frank,Keyboard,Electronics,10.0,1200.0,0.2,South,Raj,Upi,Returned
+1805.0,2026-03-08,Frank,Monitor,Electronics,5.0,12000.0,0.15,West,Vikram,Card,Returned
+1806.0,2026-04-24,Liam,Monitor,Electronics,5.0,12000.0,0.0,North,Raj,Card,Urgent
+1807.0,2026-01-07,Noah,Mouse,Electronics,8.0,750.0,0.1,North,Raj,Upi,Nan
+1808.0,2026-04-29,Bob,Monitor,Electronics,6.0,12000.0,0.1,West,Anita,Card,Nan
+1809.0,2026-05-25,Liam,Chair,Furniture,7.0,3500.0,0.05,West,Neha,Net Banking,Missing Info
+1810.0,2026-08-02,Henry,Laptop,Electronics,1.0,55000.0,0.2,North,Neha,Net Banking,Nan
+1811.0,2026-06-03,Henry,Notebook,Stationery,5.0,50.0,0.05,North,Vikram,Net Banking,Missing Info
+1812.0,2026-06-05,Sophia,Notebook,Stationery,8.0,50.0,0.15,South,Vikram,Card,Missing Info
+1813.0,2026-05-03,Henry,Keyboard,Electronics,4.0,1200.0,0.0,North,Vikram,Cash,Missing Info
+1814.0,2026-06-19,Grace,Lamp,Furniture,3.0,1500.0,0.1,North,Neha,Cash,Nan
+1815.0,2026-01-22,Alice,Printer,Electronics,9.0,8500.0,0.1,North,Vikram,Cash,Duplicate?
+1816.0,2026-04-23,Liam,Laptop,Electronics,5.0,55000.0,0.05,North,Neha,Card,Nan
+1817.0,2026-02-10,Sophia,Notebook,Stationery,7.0,50.0,0.15,North,Anita,Card,Returned
+1818.0,2026-01-23,Noah,Lamp,Furniture,4.0,1500.0,0.1,West,Neha,Cash,Returned
+1819.0,,Jack,Printer,Electronics,10.0,8500.0,0.05,South,Vikram,Cash,Missing Info
+1820.0,2026-03-12,Eva,Monitor,Electronics,5.0,12000.0,0.05,South,Neha,Card,Missing Info
+1821.0,2026-01-06,Charlie,Mouse,Electronics,10.0,750.0,0.05,West,Anita,Net Banking,Missing Info
+1822.0,2026-01-01,Henry,Mouse,Electronics,7.0,750.0,0.1,East,Raj,Net Banking,Returned
+1823.0,2026-06-16,Jack,Mouse,Electronics,8.0,750.0,0.05,North,Raj,Net Banking,Missing Info
+1824.0,2026-05-22,Ivy,Mouse,Electronics,4.0,750.0,0.2,South,Neha,Net Banking,Returned
+1825.0,2026-05-10,Jack,Notebook,Stationery,5.0,50.0,0.2,West,Anita,Net Banking,Nan
+1826.0,2026-03-31,Sophia,Notebook,Stationery,9.0,50.0,0.05,East,Raj,Net Banking,Missing Info
+1827.0,2026-02-01,Eva,Laptop,Electronics,5.0,55000.0,0.2,West,Neha,Upi,Urgent
+1828.0,2026-01-04,Jack,Table,Furniture,6.0,15000.0,0.05,North,Anita,Upi,Returned
+1829.0,2026-04-14,Eva,Printer,Electronics,1.0,8500.0,0.0,South,Raj,Cash,Urgent
+1830.0,2026-03-17,Olivia,Table,Furniture,5.0,15000.0,0.05,North,Vikram,Net Banking,Nan
+1831.0,2026-01-02,Alice,Table,Furniture,8.0,15000.0,0.1,North,Vikram,Net Banking,Urgent
+1832.0,2026-04-15,Frank,Mouse,Electronics,3.0,750.0,0.05,West,Raj,Net Banking,Duplicate?
+1833.0,2026-03-31,Frank,Printer,Electronics,3.0,8500.0,0.1,East,Neha,Upi,Returned
+1834.0,2026-06-17,Olivia,Mouse,Electronics,2.0,750.0,0.2,West,Raj,Net Banking,Missing Info
+1835.0,2026-04-12,Henry,Keyboard,Electronics,8.0,1200.0,0.0,North,Raj,Card,Duplicate?
+1836.0,2026-04-10,Bob,Chair,Furniture,10.0,3500.0,0.1,South,Raj,Card,Nan
+1837.0,,Olivia,Chair,Furniture,6.0,3500.0,0.1,South,Vikram,Card,Missing Info
+1838.0,2026-06-04,Nan,Pen,Stationery,6.0,20.0,0.1,West,Anita,Card,Returned
+1839.0,2026-03-22,Eva,Pen,Stationery,3.0,20.0,0.2,East,Anita,Cash,Duplicate?
+1840.0,2026-06-16,Olivia,Mouse,Electronics,3.0,750.0,0.05,South,Raj,Cash,Urgent
+1841.0,2026-02-07,David,Laptop,Electronics,2.0,55000.0,0.2,West,Raj,Card,Duplicate?
+1842.0,2026-01-22,Grace,Monitor,Electronics,9.0,12000.0,0.0,South,Vikram,Net Banking,Duplicate?
+1843.0,2026-03-22,David,Laptop,Electronics,8.0,55000.0,0.1,West,Vikram,Card,Nan
+1844.0,2026-04-22,Nan,Pen,Stationery,7.0,20.0,0.05,West,Raj,Net Banking,Duplicate?
+1845.0,2026-06-01,Sophia,Lamp,Furniture,4.0,1500.0,0.2,West,Raj,Cash,Duplicate?
+1846.0,2026-04-21,David,Table,Furniture,10.0,15000.0,0.0,North,Anita,Cash,Nan
+1847.0,2026-01-23,Liam,Lamp,Furniture,3.0,1500.0,0.2,North,Vikram,Upi,Duplicate?
+1848.0,2026-03-22,David,Pen,Stationery,3.0,20.0,0.2,West,Neha,Upi,Urgent
+1849.0,2026-02-11,Sophia,Printer,Electronics,6.0,8500.0,0.15,West,Anita,Card,Duplicate?
+1850.0,2026-02-06,Liam,Laptop,Electronics,2.0,55000.0,0.0,South,Neha,Cash,Duplicate?
+1851.0,2026-02-11,Kim,Laptop,Electronics,2.0,55000.0,0.1,South,Raj,Net Banking,Duplicate?
+1852.0,2026-06-04,Bob,Laptop,Electronics,1000.0,55000.0,0.0,East,Raj,Card,Returned
+1853.0,2026-02-28,Olivia,Laptop,Electronics,8.0,,0.15,North,Vikram,Upi,Returned
+1854.0,2026-02-28,Eva,Lamp,Furniture,10.0,1500.0,0.15,North,Anita,Net Banking,Urgent
+1855.0,2026-03-21,Charlie,Laptop,Electronics,5.0,55000.0,0.05,South,Vikram,Net Banking,Returned
+1856.0,2026-05-15,Henry,Laptop,Electronics,7.0,55000.0,0.2,East,Anita,Upi,Urgent
+1857.0,2026-03-23,Mia,Printer,Electronics,7.0,8500.0,0.1,West,Vikram,Card,Returned
+1858.0,2026-04-12,Frank,Desk,Furniture,6.0,7000.0,0.2,North,Neha,Net Banking,Nan
+1859.0,2026-06-03,Alice,Table,Furniture,7.0,,0.2,East,Raj,Cash,Nan
+1860.0,2026-01-22,Frank,Notebook,Stationery,6.0,50.0,0.0,South,Anita,Upi,Duplicate?
+1861.0,2026-03-08,Kim,Table,Furniture,2.0,15000.0,0.1,East,Anita,Card,Nan
+1862.0,2026-01-03,Jack,Laptop,Electronics,1000.0,55000.0,0.05,East,Vikram,Card,Urgent
+1863.0,2026-06-17,Frank,Monitor,Electronics,6.0,12000.0,0.15,North,Neha,Net Banking,Duplicate?
+1864.0,,Olivia,Monitor,Electronics,8.0,12000.0,0.05,East,Raj,Card,Missing Info
+1865.0,2026-05-06,Frank,Desk,Furniture,1.0,7000.0,0.05,East,Raj,Cash,Duplicate?
+1866.0,2026-06-29,Henry,Mouse,Electronics,1.0,750.0,0.05,West,Anita,Card,Urgent
+1867.0,2026-01-30,Mia,Laptop,Electronics,5.0,55000.0,0.2,West,Anita,Card,Urgent
+,2026-06-01,Noah,Monitor,Electronics,7.0,12000.0,0.1,East,Neha,Card,Duplicate?
+1869.0,,David,Lamp,Furniture,1.0,1500.0,0.05,North,Neha,Card,Returned
+1870.0,2026-05-25,David,Desk,Furniture,6.0,7000.0,0.15,West,Raj,Card,Returned
+1871.0,2026-03-02,Grace,Keyboard,Electronics,9.0,1200.0,0.1,South,Neha,Cash,Nan
+1872.0,2026-01-14,Grace,Monitor,Electronics,3.0,12000.0,0.1,North,Vikram,Cash,Nan
+1873.0,2026-06-22,Alice,Printer,Electronics,3.0,8500.0,0.05,East,Raj,Cash,Duplicate?
+1874.0,2026-01-24,Nan,Laptop,Electronics,6.0,55000.0,0.15,South,Raj,Card,Urgent
+1875.0,2026-06-03,Charlie,Keyboard,Electronics,10.0,1200.0,0.2,West,Anita,Card,Urgent
+1876.0,2026-01-31,Alice,Desk,Furniture,7.0,7000.0,0.15,South,Neha,Upi,Returned
+1877.0,2026-01-16,Jack,Laptop,Electronics,8.0,55000.0,0.05,East,Neha,Cash,Missing Info
+1878.0,2026-02-18,Frank,Mouse,Electronics,5.0,750.0,0.1,East,Anita,Card,Duplicate?
+1879.0,2026-05-12,Bob,Pen,Stationery,10.0,20.0,0.0,West,Anita,Upi,Urgent
+1880.0,2026-02-04,Jack,Desk,Furniture,1.0,7000.0,0.0,North,Vikram,Net Banking,Missing Info
+1881.0,2026-01-08,Ivy,Notebook,Stationery,5.0,50.0,0.1,East,Vikram,Cash,Missing Info
+1882.0,2026-04-05,Ivy,Lamp,Furniture,7.0,1500.0,0.05,North,Vikram,Card,Returned
+1883.0,2026-02-17,Eva,Chair,Furniture,5.0,3500.0,0.1,North,Neha,Card,Returned
+1884.0,2026-01-14,Ivy,Keyboard,Electronics,7.0,1200.0,0.0,West,Raj,Card,Duplicate?
+1885.0,2026-06-15,David,Keyboard,Electronics,3.0,1200.0,0.2,East,Vikram,Cash,Missing Info
+1886.0,2026-05-10,Ivy,Table,Furniture,1.0,15000.0,0.0,East,Anita,Cash,Missing Info
+1887.0,2026-04-29,Noah,Table,Furniture,1.0,15000.0,0.1,North,Vikram,Upi,Duplicate?
+1888.0,2026-06-18,Bob,Keyboard,Electronics,3.0,1200.0,0.15,North,Anita,Net Banking,Duplicate?
+1889.0,2026-06-10,Sophia,Monitor,Electronics,7.0,12000.0,0.0,West,Vikram,Cash,Returned
+1890.0,2026-06-07,Grace,Table,Furniture,4.0,15000.0,0.1,South,Anita,Cash,Urgent
+1891.0,2026-04-19,Liam,Laptop,Electronics,9.0,55000.0,0.0,South,Raj,Card,Missing Info
+1892.0,2026-02-01,David,Lamp,Furniture,4.0,1500.0,0.15,West,Vikram,Upi,Missing Info
+1893.0,2026-05-03,Olivia,Monitor,Electronics,3.0,,0.0,South,Anita,Cash,Urgent
+1894.0,2026-04-01,Mia,Desk,Furniture,4.0,7000.0,0.15,North,Vikram,Net Banking,Missing Info
+1895.0,2026-03-12,Henry,Lamp,Furniture,5.0,,0.0,West,Vikram,Net Banking,Urgent
+1896.0,2026-05-27,Sophia,Printer,Electronics,8.0,8500.0,0.0,East,Vikram,Upi,Missing Info
+1897.0,2026-11-03,Mia,Lamp,Furniture,8.0,,1.2,South,Anita,Card,Nan
+1898.0,2026-06-09,Sophia,Printer,Electronics,2.0,8500.0,0.15,West,Neha,Cash,Nan
+1899.0,2026-02-12,Sophia,Keyboard,Electronics,3.0,1200.0,0.2,West,Neha,Upi,Urgent
+1900.0,2026-06-13,Jack,Chair,Furniture,6.0,3500.0,0.1,North,Raj,Upi,Nan
+1901.0,2026-03-31,Mia,Printer,Electronics,-1.0,,0.15,East,Neha,Net Banking,Missing Info
+1902.0,2026-03-18,Olivia,Monitor,Electronics,7.0,12000.0,0.0,South,Raj,Net Banking,Returned
+1903.0,2026-05-25,Frank,Pen,Stationery,10.0,20.0,0.1,South,Raj,Cash,Duplicate?
+1904.0,2026-02-11,Grace,Desk,Furniture,10.0,7000.0,0.2,West,Anita,Upi,Returned
+1905.0,2026-03-09,Jack,Mouse,Electronics,5.0,750.0,0.05,East,Neha,Upi,Urgent
+1906.0,2026-05-28,Noah,Pen,Stationery,9.0,20.0,0.15,East,Anita,Card,Nan
+1907.0,2026-05-27,Bob,Laptop,Electronics,8.0,55000.0,0.15,South,Anita,Card,Urgent
+1908.0,2026-03-01,Noah,Notebook,Stationery,4.0,50.0,0.05,West,Neha,Upi,Duplicate?
+1909.0,2026-06-30,Grace,Table,Furniture,1.0,15000.0,0.0,East,Vikram,Net Banking,Missing Info
+1910.0,2026-02-26,Henry,Monitor,Electronics,5.0,12000.0,0.0,West,Vikram,Net Banking,Urgent
+1911.0,2026-06-17,Jack,Lamp,Furniture,7.0,1500.0,0.1,East,Raj,Cash,Nan
+1912.0,2026-06-15,Sophia,Monitor,Electronics,1.0,12000.0,0.1,East,Vikram,Cash,Missing Info
+1913.0,2026-03-28,Frank,Notebook,Stationery,-1.0,50.0,0.0,South,Anita,Upi,Missing Info
+1914.0,2026-04-30,David,Laptop,Electronics,8.0,55000.0,0.1,South,Vikram,Cash,Nan
+1915.0,2026-01-21,Frank,Printer,Electronics,8.0,8500.0,0.0,North,Raj,Card,Missing Info
+1916.0,2026-02-11,Eva,Chair,Furniture,5.0,3500.0,0.15,East,Neha,Card,Duplicate?
+1917.0,2026-06-03,Frank,Lamp,Furniture,4.0,1500.0,0.1,South,Raj,Upi,Missing Info
+1918.0,2026-04-11,Jack,Keyboard,Electronics,4.0,1200.0,0.05,North,Neha,Card,Urgent
+1919.0,2026-06-28,Noah,Mouse,Electronics,8.0,750.0,0.05,East,Anita,Upi,Nan
+1920.0,2026-05-07,Frank,Printer,Electronics,4.0,8500.0,0.05,East,Vikram,Net Banking,Urgent
+1921.0,2026-02-19,Alice,Printer,Electronics,5.0,8500.0,0.15,,Neha,Card,Urgent
+1922.0,2026-01-03,Mia,Desk,Furniture,4.0,7000.0,0.15,East,Vikram,Cash,Missing Info
+1923.0,2026-05-08,Frank,Chair,Furniture,2.0,3500.0,0.1,South,Raj,Card,Returned
+1924.0,2026-04-16,Eva,Notebook,Stationery,7.0,50.0,0.05,South,Neha,Card,Returned
+1925.0,2026-06-19,Alice,Monitor,Electronics,2.0,12000.0,0.05,North,Anita,Card,Urgent
+1926.0,2026-01-20,Jack,Desk,Furniture,9.0,7000.0,0.0,East,Raj,Net Banking,Returned
+1927.0,2026-03-20,Alice,Lamp,Furniture,8.0,1500.0,0.15,West,Raj,Net Banking,Urgent
+1928.0,2026-02-25,Frank,Keyboard,Electronics,3.0,1200.0,0.2,North,Neha,Card,Nan
+1929.0,2026-05-01,Olivia,Notebook,Stationery,10.0,50.0,0.05,South,Neha,Net Banking,Nan
+1930.0,2026-06-26,Alice,Keyboard,Electronics,9.0,1200.0,0.0,South,Anita,Card,Returned
+1931.0,2026-05-22,Noah,Notebook,Stationery,10.0,50.0,0.15,South,Anita,Net Banking,Urgent
+1932.0,2026-02-24,Noah,Mouse,Electronics,9.0,750.0,0.05,,Raj,Cash,Urgent
+1933.0,2026-06-19,Frank,Mouse,Electronics,9.0,750.0,0.2,West,Raj,Net Banking,Missing Info
+1934.0,2026-05-07,Bob,Notebook,Stationery,-5.0,50.0,0.1,South,Neha,Net Banking,Nan
+1935.0,2026-04-28,David,Lamp,Furniture,4.0,1500.0,0.05,West,Anita,Upi,Duplicate?
+1936.0,2026-01-25,Olivia,Keyboard,Electronics,6.0,1200.0,0.15,North,Neha,Cash,Duplicate?
+1937.0,2026-04-16,Jack,Table,Furniture,1.0,15000.0,0.1,East,Raj,Cash,Duplicate?
+1938.0,2026-05-10,David,Lamp,Furniture,6.0,1500.0,0.1,East,Raj,Cash,Duplicate?
+1939.0,2026-04-11,Kim,Laptop,Electronics,3.0,55000.0,1.2,South,Vikram,Upi,Duplicate?
+1940.0,2026-01-27,Alice,Pen,Stationery,1.0,20.0,0.15,North,Neha,Cash,Nan
+1941.0,2026-02-08,Olivia,Monitor,Electronics,1.0,12000.0,0.2,East,Raj,Upi,Duplicate?
+1942.0,2026-02-19,Jack,Table,Furniture,1.0,15000.0,0.0,West,Raj,Card,Urgent
+1943.0,2026-03-11,Jack,Laptop,Electronics,7.0,55000.0,0.1,West,Anita,Card,Returned
+1944.0,2026-03-30,Noah,Keyboard,Electronics,3.0,1200.0,0.05,West,Neha,Upi,Duplicate?
+1945.0,2026-03-15,Kim,Keyboard,Electronics,2.0,1200.0,0.0,East,Anita,Card,Nan
+1946.0,2026-03-05,Frank,Table,Furniture,4.0,15000.0,0.1,South,Vikram,Upi,Duplicate?
+1947.0,2026-03-25,Jack,Desk,Furniture,2.0,7000.0,0.0,North,Raj,Upi,Missing Info
+1948.0,2026-04-27,Sophia,Keyboard,Electronics,5.0,1200.0,0.15,West,Vikram,Cash,Nan
+1949.0,2026-03-27,Alice,Mouse,Electronics,2.0,750.0,0.15,South,Raj,Upi,Urgent
+1950.0,2026-05-03,Grace,Desk,Furniture,2.0,7000.0,0.05,West,Raj,Card,Duplicate?
+1951.0,2026-05-25,Liam,Chair,Furniture,8.0,3500.0,0.15,East,Neha,Cash,Duplicate?
+1952.0,2026-06-04,Mia,Desk,Furniture,1.0,7000.0,0.2,South,Anita,Upi,Urgent
+1953.0,2026-01-25,Noah,Pen,Stationery,5.0,20.0,0.2,West,Vikram,Net Banking,Returned
+1954.0,2026-06-12,Liam,Mouse,Electronics,10.0,750.0,0.2,North,Vikram,Cash,Duplicate?
+1955.0,2026-04-26,Olivia,Printer,Electronics,5.0,8500.0,0.15,West,Raj,Card,Urgent
+1956.0,2026-02-25,Grace,Lamp,Furniture,2.0,1500.0,0.0,North,Raj,Cash,Nan
+1957.0,2026-04-24,Bob,Chair,Furniture,10.0,3500.0,0.05,West,Raj,Upi,Urgent
+1958.0,2026-02-02,Alice,Notebook,Stationery,-5.0,50.0,0.15,East,Anita,Net Banking,Nan
+1959.0,2026-05-27,David,Desk,Furniture,1.0,7000.0,0.1,West,Neha,Cash,Missing Info
+1960.0,2026-01-21,Liam,Monitor,Electronics,6.0,12000.0,0.15,East,Anita,Card,Returned
+1961.0,2026-04-09,Henry,Mouse,Electronics,2.0,750.0,0.2,South,Anita,Net Banking,Missing Info
+1962.0,2026-04-15,Jack,Printer,Electronics,2.0,8500.0,0.15,South,Vikram,Net Banking,Returned
+1963.0,2026-01-11,David,Keyboard,Electronics,,1200.0,0.15,North,Vikram,Upi,Missing Info
+1964.0,2026-01-30,Henry,Notebook,Stationery,7.0,50.0,0.2,North,Anita,Upi,Duplicate?
+1965.0,2026-05-11,Ivy,Monitor,Electronics,6.0,12000.0,0.05,North,Neha,Upi,Nan
+1966.0,2026-02-21,Grace,Lamp,Furniture,8.0,1500.0,0.05,West,Vikram,Card,Urgent
+1967.0,2026-01-03,David,Pen,Stationery,7.0,20.0,0.05,North,Anita,Cash,Nan
+1968.0,2026-06-06,Olivia,Mouse,Electronics,1.0,750.0,0.2,South,Raj,Card,Duplicate?
+1969.0,2026-05-04,Jack,Printer,Electronics,9.0,8500.0,0.15,West,Anita,Upi,Nan
+1970.0,2026-05-07,Eva,Pen,Stationery,4.0,20.0,0.1,West,Neha,Card,Urgent
+1971.0,2026-05-20,Frank,Laptop,Electronics,10.0,55000.0,0.0,,Neha,Net Banking,Duplicate?
+1972.0,2026-03-22,Sophia,Laptop,Electronics,1.0,55000.0,0.15,South,Neha,Card,Duplicate?
+1973.0,2026-05-01,Nan,Printer,Electronics,6.0,8500.0,0.15,North,Raj,Net Banking,Returned
+1974.0,2026-03-20,Bob,Printer,Electronics,5.0,8500.0,1.2,East,Vikram,Card,Urgent
+1975.0,2026-06-20,Ivy,Table,Furniture,3.0,15000.0,0.1,West,Neha,Upi,Duplicate?
+1976.0,2026-01-07,Eva,Notebook,Stationery,9.0,50.0,0.1,North,Neha,Net Banking,Returned
+1977.0,2026-06-05,Noah,Lamp,Furniture,7.0,1500.0,0.1,South,Raj,Card,Duplicate?
+1978.0,2026-01-09,Eva,Notebook,Stationery,9.0,50.0,0.05,South,Vikram,Net Banking,Returned
+1979.0,2026-04-25,Bob,Lamp,Furniture,7.0,1500.0,0.05,South,Vikram,Upi,Nan
+1980.0,2026-02-23,Alice,Monitor,Electronics,5.0,12000.0,0.0,North,Raj,Net Banking,Nan
+1981.0,2026-01-06,Charlie,Monitor,Electronics,3.0,12000.0,0.2,North,Vikram,Upi,Duplicate?
+1982.0,2026-01-22,Noah,Laptop,Electronics,1.0,55000.0,0.05,South,Raj,Card,Duplicate?
+1983.0,2026-01-22,Liam,Notebook,Stationery,,50.0,0.0,South,Neha,Card,Missing Info
+1984.0,2026-03-24,Ivy,Chair,Furniture,7.0,3500.0,0.0,North,Anita,Cash,Urgent
+1985.0,2026-05-12,Jack,Keyboard,Electronics,1.0,1200.0,0.05,East,Anita,Net Banking,Returned
+1986.0,2026-02-10,Nan,Mouse,Electronics,3.0,750.0,0.0,North,Vikram,Upi,Duplicate?
+1987.0,2026-01-05,Mia,Keyboard,Electronics,4.0,1200.0,0.2,North,Anita,Cash,Urgent
+1988.0,2026-05-26,Nan,Printer,Electronics,,8500.0,0.1,East,Raj,Upi,Urgent
+1989.0,2026-02-06,Noah,Laptop,Electronics,1000.0,55000.0,0.05,South,Vikram,Net Banking,Nan
+1990.0,2026-05-06,Frank,Pen,Stationery,3.0,20.0,0.15,West,Neha,Cash,Urgent
+1991.0,2026-03-12,Olivia,Lamp,Furniture,5.0,1500.0,0.0,North,Raj,Upi,Duplicate?
+1992.0,2026-05-25,Jack,Printer,Electronics,4.0,8500.0,0.05,East,Neha,Upi,Duplicate?
+1993.0,2026-04-02,Ivy,Pen,Stationery,5.0,20.0,0.2,North,Neha,Cash,Nan
+1994.0,2026-06-21,Jack,Lamp,Furniture,9.0,1500.0,0.2,East,Raj,Upi,Nan
+1995.0,2026-01-26,Frank,Monitor,Electronics,5.0,,0.15,,Anita,Net Banking,Urgent
+1996.0,2026-01-26,Mia,Monitor,Electronics,2.0,12000.0,0.0,North,Neha,Card,Urgent
+1997.0,2026-01-28,Sophia,Pen,Stationery,9.0,20.0,0.05,North,Vikram,Card,Duplicate?
+1998.0,2026-06-15,Olivia,Laptop,Electronics,2.0,55000.0,0.0,West,Raj,Net Banking,Urgent
+1999.0,2026-04-30,Bob,Mouse,Electronics,7.0,750.0,0.05,West,Neha,Card,Duplicate?
+2000.0,2026-02-20,Henry,Mouse,Electronics,1.0,750.0,0.1,,Vikram,Upi,Urgent

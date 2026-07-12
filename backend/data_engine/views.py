@@ -1,0 +1,235 @@
+"""
+Views for the data_engine app.
+
+Handles file upload, data cleaning, schema inspection, and
+read-only SQL query execution.
+"""
+import json
+import os
+import tempfile
+import logging
+import pandas as pd
+from django.conf import settings
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from rest_framework import status
+from .cleaner import detect_and_read_file, clean_dataframe, UnsupportedFileError
+from .db_utils import execute_readonly_query
+from core.models import Dataset
+
+logger = logging.getLogger('data_engine')
+
+
+@api_view(['POST'])
+def upload_dataset(request):
+    """
+    Upload a CSV or Excel file, run the universal cleaning pipeline,
+    and store metadata in the Dataset model.
+    """
+    file = request.FILES.get('file')
+    if not file:
+        return Response({'error': 'No file provided.'}, status=status.HTTP_400_BAD_REQUEST)
+
+    filename = file.name
+    file_bytes = file.read()
+
+    # Check file size before any processing
+    if len(file_bytes) > 20 * 1024 * 1024:
+        return Response({
+            'error': f'File size {len(file_bytes) / 1024 / 1024:.1f} MB exceeds the 20 MB limit.'
+        }, status=status.HTTP_400_BAD_REQUEST)
+
+    # Write uploaded bytes to a temporary file for the cleaner
+    upload_dir = os.path.join(settings.MEDIA_ROOT, 'uploads')
+    os.makedirs(upload_dir, exist_ok=True)
+    safe_name = f"{pd.Timestamp.now().strftime('%Y%m%d_%H%M%S')}_{filename.replace(' ', '_')}"
+    temp_path = os.path.join(upload_dir, safe_name + '_original')
+
+    with open(temp_path, 'wb') as f:
+        f.write(file_bytes)
+
+    # Run universal cleaning pipeline
+    try:
+        df = detect_and_read_file(temp_path)
+        df, cleaning_report = clean_dataframe(df)
+    except UnsupportedFileError as e:
+        logger.error(f"Unsupported file: {e}")
+        # Clean up temp file
+        try:
+            os.remove(temp_path)
+        except OSError:
+            pass
+        return Response({'error': str(e)}, status=status.HTTP_400_BAD_REQUEST)
+    except Exception as e:
+        logger.error(f"Cleaning pipeline failed: {e}")
+        try:
+            os.remove(temp_path)
+        except OSError:
+            pass
+        return Response({'error': f'Data cleaning failed: {str(e)}'}, status=status.HTTP_400_BAD_REQUEST)
+
+    # Clean up original temp file
+    try:
+        os.remove(temp_path)
+    except OSError:
+        pass
+
+    # Save cleaned CSV for later DB loading
+    cleaned_path = os.path.join(upload_dir, safe_name + '_cleaned.csv')
+    df.to_csv(cleaned_path, index=False)
+    logger.info(f"Cleaned data saved to: {cleaned_path}")
+
+    # Build metadata
+    columns = list(df.columns)
+    row_count = len(df)
+    column_count = len(columns)
+
+    # Preview
+    preview = df.head(100).to_dict(orient='records')
+
+    # Schema snapshot
+    dtypes = {col: str(df[col].dtype) for col in columns}
+    schema_snapshot = {
+        'columns': columns,
+        'dtypes': dtypes,
+        'row_count': row_count,
+        'column_count': column_count,
+    }
+
+    # Save to database using the Dataset model
+    table_name = f"dataset_{pd.Timestamp.now().strftime('%Y%m%d_%H%M%S')}"
+    dataset = Dataset.objects.create(
+        name=filename,
+        uploaded_file=cleaned_path,
+        table_name=table_name,
+        schema_snapshot=schema_snapshot,
+        cleaning_report=cleaning_report,
+    )
+
+    logger.info(f"Dataset saved: id={dataset.id}, name={filename}, rows={row_count}, cols={column_count}")
+
+    return Response({
+        'id': dataset.id,
+        'name': filename,
+        'table_name': table_name,
+        'row_count': row_count,
+        'column_count': column_count,
+        'columns': columns,
+        'dtypes': dtypes,
+        'schema_snapshot': schema_snapshot,
+        'cleaning_report': cleaning_report,
+        'preview': preview,
+    }, status=status.HTTP_201_CREATED)
+
+
+@api_view(['GET'])
+def get_schema(request, dataset_id):
+    """Return the schema (columns + types) for an uploaded dataset."""
+    try:
+        dataset = Dataset.objects.get(pk=dataset_id)
+    except Dataset.DoesNotExist:
+        return Response({'error': 'Dataset not found.'}, status=status.HTTP_404_NOT_FOUND)
+
+    schema = dataset.schema_snapshot
+    columns = schema.get('columns', [])
+    dtypes = schema.get('dtypes', {})
+
+    schema_text = f"Table: {dataset.table_name}\n"
+    for col in columns:
+        dtype = dtypes.get(col, 'unknown')
+        schema_text += f"  - {col} ({dtype})\n"
+
+    return Response({
+        'id': dataset.id,
+        'name': dataset.name,
+        'table_name': dataset.table_name,
+        'columns': columns,
+        'dtypes': dtypes,
+        'schema_text': schema_text,
+        'row_count': schema.get('row_count', 0),
+        'schema_snapshot': schema,
+    })
+
+
+@api_view(['POST'])
+def execute_sql(request):
+    """
+    Execute a read-only SQL query against the connected database.
+    The SQL is generated by the AI engine and submitted here for execution.
+    """
+    sql = request.data.get('sql', '').strip()
+    if not sql:
+        return Response({'error': 'No SQL provided.'}, status=status.HTTP_400_BAD_REQUEST)
+
+    # Basic safety check — only allow SELECT
+    sql_upper = sql.strip().upper()
+    if not sql_upper.startswith('SELECT') and not sql_upper.startswith('WITH'):
+        return Response({'error': 'Only SELECT queries are allowed.'}, status=status.HTTP_400_BAD_REQUEST)
+
+    result = execute_readonly_query(sql)
+    return Response(result)
+
+
+@api_view(['POST'])
+def inspect_database_schema(request):
+    """
+    Introspect the connected PostgreSQL database and return schema context
+    as structured text (no vector store / retrieval layer).
+    """
+    sql = """
+        SELECT
+            table_name,
+            column_name,
+            data_type,
+            is_nullable,
+            character_maximum_length
+        FROM information_schema.columns
+        WHERE table_schema = 'public'
+        ORDER BY table_name, ordinal_position;
+    """
+    result = execute_readonly_query(sql)
+    if not result['success']:
+        return Response(result)
+
+    # Build structured schema text
+    tables = {}
+    for row in result['rows']:
+        table_name = row[0]
+        col_name = row[1]
+        data_type = row[2]
+        nullable = row[3]
+        max_len = row[4]
+        if table_name not in tables:
+            tables[table_name] = []
+        col_info = f"  - {col_name} ({data_type})"
+        if nullable == 'YES':
+            col_info += " nullable"
+        if max_len:
+            col_info += f" max_length={max_len}"
+        tables[table_name].append(col_info)
+
+    schema_lines = ["Database Schema (public schema):"]
+    for tname, cols in tables.items():
+        schema_lines.append(f"\nTable: {tname}")
+        schema_lines.extend(cols)
+    schema_text = "\n".join(schema_lines)
+
+    return Response({
+        'success': True,
+        'schema_text': schema_text,
+        'tables': list(tables.keys()),
+        'raw_columns': result['columns'],
+        'raw_rows': result['rows'],
+    })
+
+
+@api_view(['GET'])
+def get_table_preview(request):
+    """Return a preview (first 100 rows) of a given table."""
+    table_name = request.query_params.get('table', '')
+    if not table_name:
+        return Response({'error': 'No table parameter provided.'}, status=status.HTTP_400_BAD_REQUEST)
+
+    sql = f'SELECT * FROM "{table_name}" LIMIT 100;'
+    result = execute_readonly_query(sql)
+    return Response(result)
